@@ -1,0 +1,40 @@
+{
+  "counts": {
+    "B": 1000,
+    "C": 1000,
+    "total": 2000,
+    "batch_1": 1000,
+    "batch_2": 1000
+  },
+  "rejected_before_C_1000": {
+    "B_structure_overlap": 66,
+    "combined_scaffold_cap": 4
+  },
+  "structure_overlap": 0,
+  "scaffold_groups": 1719,
+  "max_per_scaffold": 2,
+  "risk_flags": {
+    "B": 934,
+    "C": 0
+  },
+  "known_activity": {
+    "B": 0,
+    "C": 0
+  },
+  "curated_train_overlap": {
+    "B": 0,
+    "C": 0
+  },
+  "source_hashes": {
+    "configs/c3_docking.json": "a7520c1d21088f585e08e77adcf361f428651292e9caecd3132e140246b0bcad",
+    "experiment/activity/c2_1/B_risk_weighted_candidates.csv": "fd559aee04a10132ca45e689af69749cb9922395d6e0c0870bb0727557b699b2",
+    "experiment/activity/c2_1/C_strict_0_5_candidates.csv": "9298a9fb2a5b1abae5b292038ffb844ceaa1ad0c2a07d8354d82614c6ab9f0ec",
+    "experiment/activity/c2/full/predictions.csv": "1ef36026b99016e8607c270f924eab05543d1911300da3f32c7d4703a09bb94e",
+    "data/reference/7kk4/receptor_chain_A.pdb": "6f61d608b6f18ec281e788974aee70781ca33124b7b81a99cba1649132bcf9ff",
+    "data/reference/7kk4/olaparib_crystal_A.sdf": "8d510c7df08f8f2466d5d5aca7754850da51d458f7ca3ba742ac8556fe735127"
+  },
+  "candidate_sha256": "0ac159dce30f6ba72029b76b7daf880d58053d9b2a291574835d7758c1a5ab8d",
+  "pilot_sha256": "bdaa4acc6807fd840ce6af1f0fa96a5a6419618a92cba220f74efad2fb5e3119",
+  "reference_sha256": "3e500f521a5866953a246ee582b44980c44369ae51e1cfcd97b829d5fcec15ab",
+  "selection": "B first 1000 in C-2.1 order; C first 1000 in C-2.1 order excluding B exact structure key and combined scaffold cap 2; ties retained from C-2.1 priority/rank/SMILES order; wave 1 group ranks 1-500, wave 2 501-1000"
+}

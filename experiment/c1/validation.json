@@ -1,0 +1,80 @@
+{
+  "phase": "C-1",
+  "status": "success",
+  "pilot": {
+    "mode": "pilot",
+    "status": "complete",
+    "run_dir": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\c1\\pilot_parallel_final",
+    "counts": {
+      "source_rows": 1000,
+      "valid_rows": 955,
+      "invalid_rows": 45,
+      "eligible_rows": 822,
+      "eligible_unique": 822,
+      "duplicate_eligible_rows": 0,
+      "scored_unique": 822,
+      "shortlist_rows": 822
+    },
+    "config_hash": "0ad39d8537846ebaa864474214d49fea6f03a0b7531c466aa302c7375eab8c8a",
+    "shortlist_sha256": "d3d21ae32b10518a6f893127ade57e3bd7f7d1235ff9e98e6ba29ff78b3638db",
+    "selection_paths": {
+      "global": 822,
+      "diversity": 0,
+      "fill": 0
+    },
+    "shortlist_scaffold_groups": 791,
+    "max_score": 1.0,
+    "top_score_ties": 60,
+    "full_library_processed": false
+  },
+  "full": {
+    "mode": "full",
+    "status": "complete",
+    "run_dir": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\c1\\full",
+    "counts": {
+      "source_rows": 2897819,
+      "valid_rows": 2776799,
+      "invalid_rows": 121020,
+      "eligible_rows": 2404274,
+      "eligible_unique": 2404139,
+      "duplicate_eligible_rows": 135,
+      "scored_unique": 2404139,
+      "shortlist_rows": 30000
+    },
+    "config_hash": "1ee3f95befc764cac84760ed5a457dff941c4902ec78588acef89782f8b0e974",
+    "shortlist_sha256": "9615c5962bf8fba532c7092e25442812354a4ad70926a1c0f0b0793e3e42faeb",
+    "selection_paths": {
+      "global": 25000,
+      "diversity": 5000,
+      "fill": 0
+    },
+    "shortlist_scaffold_groups": 18486,
+    "max_score": 1.0,
+    "top_score_ties": 191371,
+    "full_library_processed": true
+  },
+  "resume_fixture": {
+    "source_rows": 10,
+    "valid_rows": 7,
+    "eligible_unique": 5,
+    "prepare_and_infer_interrupted_then_resumed": true
+  },
+  "parallel_resume_fixture": {
+    "status": "complete",
+    "source_rows": 1000,
+    "eligible_unique": 822
+  },
+  "parallel_benchmark": {
+    "result_file": "experiment/benchmark/c1_parallel/results.json",
+    "seconds": 83.92904809999163,
+    "cpu_outputs_identical": true,
+    "chosen_cpu_workers": 8,
+    "chosen_gpu_workers": 2,
+    "chosen_gpu_batch_each": 128
+  },
+  "official_cli_comparison_max_abs_diff": 2.384185791015625e-07,
+  "classification_scores_not_pIC50": true,
+  "parpi_independent_validation": "needs_validation",
+  "rf_checkpoint": "unavailable; deferred to C-2",
+  "c2_started": false
+}

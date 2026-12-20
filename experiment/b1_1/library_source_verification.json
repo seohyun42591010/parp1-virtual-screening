@@ -1,0 +1,22 @@
+{
+  "checked_utc": "2026-12-18T21:27:59.006453+00:00",
+  "zip_path": "data\\raw\\chembl_37_id_smiles.zip",
+  "zip_bytes": 51048306,
+  "zip_sha256": "fc7552122ff73bde8e7483ade70959aaede2b8c9e7998c4585812f2309d82416",
+  "members": [
+    {
+      "name": "chembl_37_id_smiles.txt",
+      "bytes": 213467164,
+      "compressed_bytes": 51048162,
+      "crc": 3699633836,
+      "unsafe_path": false
+    }
+  ],
+  "member_sha256": "dac8af44afb68c7fa7e84c055a6ffd485004850866023d31e81c26ef259420a7",
+  "existing_txt_path": "chembl_37_id_smiles\\chembl_37_id_smiles.txt",
+  "existing_txt_bytes": 213467164,
+  "existing_txt_sha256": "dac8af44afb68c7fa7e84c055a6ffd485004850866023d31e81c26ef259420a7",
+  "identical_bytes": true,
+  "header_preview": "chembl_id\tsmiles",
+  "data_rows": 2897819
+}

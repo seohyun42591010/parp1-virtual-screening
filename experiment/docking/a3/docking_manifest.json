@@ -1,0 +1,140 @@
+{
+  "utc": "2026-12-18T21:00:19.867332+00:00",
+  "source_urls": {
+    "7KK4.pdb": {
+      "url": "https://files.rcsb.org/download/7KK4.pdb",
+      "bytes": 498798,
+      "sha256": "0b070495586f6210cf6ca766efaef8a6511864493505c570a7d09ede87a40c46"
+    },
+    "7KK4.cif": {
+      "url": "https://files.rcsb.org/download/7KK4.cif",
+      "bytes": 624684,
+      "sha256": "1860f741777be61010317093c060a459b949233924162a12226e8c0fb4eb37cd"
+    },
+    "09L_ideal.sdf": {
+      "url": "https://files.rcsb.org/ligands/download/09L_ideal.sdf",
+      "bytes": 3894,
+      "sha256": "bfefcecea9f3e8ba21ac690c8b5683b4ffb9b419e4d6d8630351975364742fc6"
+    }
+  },
+  "files": {
+    "data/reference/7kk4/09L_ideal.sdf": {
+      "bytes": 3894,
+      "sha256": "bfefcecea9f3e8ba21ac690c8b5683b4ffb9b419e4d6d8630351975364742fc6"
+    },
+    "data/reference/7kk4/7KK4.cif": {
+      "bytes": 624684,
+      "sha256": "1860f741777be61010317093c060a459b949233924162a12226e8c0fb4eb37cd"
+    },
+    "data/reference/7kk4/7KK4.pdb": {
+      "bytes": 498798,
+      "sha256": "0b070495586f6210cf6ca766efaef8a6511864493505c570a7d09ede87a40c46"
+    },
+    "data/reference/7kk4/complex_chain_A.pdb": {
+      "bytes": 229687,
+      "sha256": "5d45f3b1bc6a0ee99489f31b9910a47022a2e670fe8b8a99cd457669453db5b2"
+    },
+    "data/reference/7kk4/olaparib_crystal_A.sdf": {
+      "bytes": 2862,
+      "sha256": "8d510c7df08f8f2466d5d5aca7754850da51d458f7ca3ba742ac8556fe735127"
+    },
+    "data/reference/7kk4/olaparib_input_seed42.sdf": {
+      "bytes": 4814,
+      "sha256": "77cba048b02474563de69c254e64b1ca371262626c9ab43e12d18cf4098ef459"
+    },
+    "data/reference/7kk4/preparation_metadata.json": {
+      "bytes": 1577,
+      "sha256": "411d7da0fd7627d474844398ab3b525220582d2948a2fd238e0c60f187245a12"
+    },
+    "data/reference/7kk4/receptor_chain_A.pdb": {
+      "bytes": 220093,
+      "sha256": "6f61d608b6f18ec281e788974aee70781ca33124b7b81a99cba1649132bcf9ff"
+    },
+    "data/reference/7kk4/source_manifest.json": {
+      "bytes": 568,
+      "sha256": "b9534a38fb56399657a3c70edad7ab77c149a54799f0b0ddc6de7b9af847cb8f"
+    },
+    "experiment/docking/a3/redock_seed42.sdf": {
+      "bytes": 27000,
+      "sha256": "e0f2c67db18cf50a7f43cc239ff6b4ee566e40f08b7c91efcea3ba1fe358648f"
+    },
+    "experiment/docking/a3/redock_seed42_gpucheck.sdf": {
+      "bytes": 27000,
+      "sha256": "e0f2c67db18cf50a7f43cc239ff6b4ee566e40f08b7c91efcea3ba1fe358648f"
+    },
+    "experiment/docking/a3/redock_seed43.sdf": {
+      "bytes": 27000,
+      "sha256": "361c453bfcdc236eb9c8c177002930354b9ae2c489b2a94fd6956e9c52724dc2"
+    },
+    "experiment/docking/a3/redock_seed44.sdf": {
+      "bytes": 27000,
+      "sha256": "21148547e881e3d7757f1683a0f48904c105a152ea8add7bcf0541990d640531"
+    },
+    "experiment/docking/a3/pose_scores.csv": {
+      "bytes": 2033,
+      "sha256": "fe407bbc53b8d2df52b01488c29159925efaedc58110c085d0862680462fdf42"
+    },
+    "experiment/docking/a3/redock_summary.csv": {
+      "bytes": 389,
+      "sha256": "b45bcc9c716671697f0581f9b6c80aa28e873824e217d484e86c7d939151ce3b"
+    }
+  },
+  "selected_author_chain": "A",
+  "selected_cif_ligand_label_asym": "C",
+  "other_author_chain_B_cif_label_asym": "D",
+  "crystal_ligand_heavy_atoms": 32,
+  "receptor": "data/reference/7kk4/receptor_chain_A.pdb",
+  "preparation": "Original atom coordinates retained, CCD atom order/bond orders from mmCIF and ideal SDF, water/ions excluded, no missing residue rebuilding; GNINA handles receptor atom typing and ligand H.",
+  "structure_note": "Author chain A ligand A9001 maps to mmCIF label asym C; B9001 maps to D. PDB REMARK 465 lists missing residues; no reconstruction.",
+  "grid": {
+    "ligand_center": [
+      -9.457,
+      5.3585,
+      26.2795
+    ],
+    "ligand_min": [
+      -12.532,
+      -1.747,
+      24.045
+    ],
+    "ligand_max": [
+      -6.382,
+      12.464,
+      28.514
+    ],
+    "autobox_add_A": 4,
+    "nominal_box_size_A": [
+      14.15,
+      22.211,
+      12.468999999999998
+    ],
+    "gnina_explicit_final_grid": "not printed by CLI; autobox_extend default 1 may enlarge box for input conformer"
+  },
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "image_tag": "gnina/gnina:v1.3.3",
+  "gnina_version": "v1.3.3 master:6fe1ce2",
+  "docker_cpu_available": 28,
+  "docker_memory_bytes": 16597594112,
+  "limits": {
+    "cpus": 8,
+    "memory": "12g",
+    "gpu_device": 0
+  },
+  "settings": {
+    "exhaustiveness": 8,
+    "num_modes": 9,
+    "cnn_scoring": "rescore",
+    "cnn_model": "default ensemble (not explicitly named in output)",
+    "pose_sort_order": "CNNscore (CLI default)",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "gpu_compute_evidence": {
+    "nvidia_smi_samples_with_compute_pid": 4,
+    "sample_file": "experiment/docking/a3/logs/gpu_samples.json"
+  },
+  "license_redistribution": "External GNINA image/code and RCSB structures are not redistributed via this project; consult upstream licenses and RCSB terms before redistribution."
+}

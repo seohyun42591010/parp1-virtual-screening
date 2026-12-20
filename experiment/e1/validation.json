@@ -1,0 +1,257 @@
+{
+  "status": "partial",
+  "checks": [
+    {
+      "check": "D2 funnel",
+      "status": "pass",
+      "observed": [
+        3000,
+        2361,
+        1009,
+        1007,
+        150,
+        108,
+        5
+      ],
+      "source_paths": [
+        "experiment/generation/d2/full/normalized.csv",
+        "experiment/generation/d2/full/selection.csv",
+        "experiment/generation/d2/full/docking.csv",
+        "experiment/generation/d2/full/final_candidates.csv"
+      ],
+      "source_sha256": {
+        "experiment/generation/d2/full/normalized.csv": "d2e733ee832c9345cff057160dae79f43207a8f982b13fe6d3138618ddd03df3",
+        "experiment/generation/d2/full/selection.csv": "b76fae5b6d6528543b147fd4816964bbe06773ff18841cd99466565f97a5c7bc",
+        "experiment/generation/d2/full/docking.csv": "ac17b840ba698151490e1ad6aaa1e870dc62be2a5eccdbb4df9ad4382441a0b1",
+        "experiment/generation/d2/full/final_candidates.csv": "1007874ce5df9391fb66f95c4ed7d0b7969bb31a87d4d2c8abb227a8da66e84f"
+      },
+      "note": ""
+    },
+    {
+      "check": "D2 original match scope",
+      "status": "pass",
+      "observed": {
+        "all": 11,
+        "eligible": 10,
+        "predicted": 1007,
+        "selected_matched": 0
+      },
+      "source_paths": [
+        "experiment/generation/d2/full/novelty.json",
+        "experiment/generation/d2/full/normalized.csv",
+        "experiment/generation/d2/full/selection.csv"
+      ],
+      "source_sha256": {
+        "experiment/generation/d2/full/novelty.json": "c6e39fc2f07a7b8eb6975ea7c8c52f0b5705556516faf8a822b9ca251cc181ce",
+        "experiment/generation/d2/full/normalized.csv": "d2e733ee832c9345cff057160dae79f43207a8f982b13fe6d3138618ddd03df3",
+        "experiment/generation/d2/full/selection.csv": "b76fae5b6d6528543b147fd4816964bbe06773ff18841cd99466565f97a5c7bc"
+      },
+      "note": ""
+    },
+    {
+      "check": "D2 seed overlap",
+      "status": "pass",
+      "observed": {
+        "per_seed": {
+          "C3B0014": 300,
+          "C3B0751": 356,
+          "C3C0251": 353
+        },
+        "cross_seed": 0
+      },
+      "source_paths": [
+        "experiment/generation/d2/full/normalized.csv"
+      ],
+      "source_sha256": {
+        "experiment/generation/d2/full/normalized.csv": "d2e733ee832c9345cff057160dae79f43207a8f982b13fe6d3138618ddd03df3"
+      },
+      "note": ""
+    },
+    {
+      "check": "D2 candidate direction",
+      "status": "pass",
+      "observed": {
+        "affinity_worse": 5,
+        "rf_better": 5,
+        "esol_better": 4,
+        "cnnscore_better": 4,
+        "cnnaffinity_better": 1
+      },
+      "source_paths": [
+        "experiment/d2_1/candidate_comparison.csv"
+      ],
+      "source_sha256": {
+        "experiment/d2_1/candidate_comparison.csv": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6"
+      },
+      "note": ""
+    },
+    {
+      "check": "Original coverage interpretation",
+      "status": "partial",
+      "observed": {
+        "source_rows": 2897819,
+        "parent_failures": 121020,
+        "parent_success": 2776799
+      },
+      "source_paths": [
+        "experiment/generation/d2/full/novelty.json",
+        "experiment/c1/validation.json"
+      ],
+      "source_sha256": {
+        "experiment/generation/d2/full/novelty.json": "c6e39fc2f07a7b8eb6975ea7c8c52f0b5705556516faf8a822b9ca251cc181ce",
+        "experiment/c1/validation.json": "14d77c28618022a8a3948ca21feda3a5224c143703c7ac0c8cba94bbdb4860e4"
+      },
+      "note": "100% row coverage, 95.82% successful parent preprocessing; external novelty not established"
+    },
+    {
+      "check": "C1 screening funnel and tie",
+      "status": "pass",
+      "observed": {
+        "counts": {
+          "source_rows": 2897819,
+          "valid_rows": 2776799,
+          "invalid_rows": 121020,
+          "eligible_rows": 2404274,
+          "eligible_unique": 2404139,
+          "duplicate_eligible_rows": 135,
+          "scored_unique": 2404139,
+          "shortlist_rows": 30000
+        },
+        "top_ties": 191371,
+        "shortlist_scaffolds": 18486
+      },
+      "source_paths": [
+        "experiment/c1/validation.json",
+        "experiment/c2/c1_score_tie_audit.json"
+      ],
+      "source_sha256": {
+        "experiment/c1/validation.json": "14d77c28618022a8a3948ca21feda3a5224c143703c7ac0c8cba94bbdb4860e4",
+        "experiment/c2/c1_score_tie_audit.json": "84a79635ead8e4630a03398ec9fc85820da6bb6d892e0a28514321fe732bbd28"
+      },
+      "note": ""
+    },
+    {
+      "check": "Model split and regression validation",
+      "status": "pass",
+      "observed": {
+        "curated": 570,
+        "scaffold_split": [
+          476,
+          47,
+          47
+        ],
+        "rf_test_rmse": 1.0058172390094566,
+        "chemprop_test_rmse": 1.3038422862111796,
+        "esol_test_rmse": 0.706828683740563
+      },
+      "source_paths": [
+        "experiment/b1/validation.json",
+        "experiment/b1_1/validation.json"
+      ],
+      "source_sha256": {
+        "experiment/b1/validation.json": "0a37e80ed6105f1041a20b0815ecd2ee450eee1f6375a5b0d1c64ef07b97f688",
+        "experiment/b1_1/validation.json": "d701d52aaf20595948a3d35a2f9ec94726babdaf33e6f08c41ba8f2363e1e680"
+      },
+      "note": "small scaffold test sets; not candidate-specific uncertainty"
+    },
+    {
+      "check": "C3 docking audit",
+      "status": "pass",
+      "observed": {
+        "targets": 2000,
+        "success": 1159,
+        "failures": 841,
+        "B_success": 647,
+        "C_success": 512,
+        "prepare_failure": 838,
+        "output_validation_failure": 3,
+        "gnina_process_failure": 0
+      },
+      "source_paths": [
+        "experiment/c3/selection_manifest.json",
+        "experiment/c3_1/validation.json",
+        "experiment/c3_1/phase_c3_1_summary.md"
+      ],
+      "source_sha256": {
+        "experiment/c3/selection_manifest.json": "75cf99ac85987d4a2d048b3bebfd9e4dc249ab9a75f1458f7e6b94bc1f919193",
+        "experiment/c3_1/validation.json": "73219c6232f00fe2575b5a4643dd4810a98bc531a8af75566ec9f94522d1872a",
+        "experiment/c3_1/phase_c3_1_summary.md": "820873030c2214f2efc6b32986931f8c95ffc5910ee1a41d78f3aaefc675a36f"
+      },
+      "note": "B/C selected nonrandomly; failures bias observed success cohort"
+    },
+    {
+      "check": "A3 redocking",
+      "status": "pass",
+      "observed": [
+        1.013480768040272,
+        1.0262886498507617
+      ],
+      "source_paths": [
+        "experiment/docking/a3/validation.json",
+        "experiment/docking/a3/docking_manifest.json"
+      ],
+      "source_sha256": {
+        "experiment/docking/a3/validation.json": "ddd35171443a76f53d5fefc60e7341b02cc37902baa8f163fca2ade291bc5d26",
+        "experiment/docking/a3/docking_manifest.json": "0fc825a10bdba957fbe1c5c8098cde6dd9e21aad360730e92f6bccc39958f5e8"
+      },
+      "note": "single ligand, one receptor"
+    },
+    {
+      "check": "D1 final selection",
+      "status": "pass",
+      "observed": {
+        "ids": [
+          "C3B0014",
+          "C3B0019",
+          "C3B0751",
+          "C3C0238",
+          "C3C0251",
+          "C3C0277"
+        ],
+        "scaffolds": 6,
+        "max_pairwise_tanimoto": 0.25
+      },
+      "source_paths": [
+        "experiment/d1/validation.json",
+        "experiment/d1/final_candidates.csv"
+      ],
+      "source_sha256": {
+        "experiment/d1/validation.json": "bf32236c62e1dc43460f6cd8410d612f819ad2862886ccebaa5c958ab1260136",
+        "experiment/d1/final_candidates.csv": "c945be360899900072eb1c736efac7f2522ed2803cb98c4fffc66df51c5d4ec4"
+      },
+      "note": "group review and post hoc choice; not top six overall"
+    },
+    {
+      "check": "D2 runtime/device",
+      "status": "partial",
+      "observed": {
+        "version": "REINVENT 4.8.24 (C) AstraZeneca 2017, 2023 using PyTorch 2.12.0+cpu.",
+        "device": "CPU torch per model manifest",
+        "exact_full_wall_time": "not stored in summary"
+      },
+      "source_paths": [
+        "experiment/generation/d2/full/identity.json",
+        "experiment/environment/d2/model_manifest.json",
+        "configs/d2/run.json"
+      ],
+      "source_sha256": {
+        "experiment/generation/d2/full/identity.json": "1703498d4bcae83445c816c3ae43d776e7a603ff8135566fd94c558bfddbfc54",
+        "experiment/environment/d2/model_manifest.json": "083c1344c67b654305abbde0be14c27bb954b1fb57b68f3d68ece0442b786610",
+        "configs/d2/run.json": "4cead6d99396bffdefd8580730551674077c0150cafb7dab0b2406d99404db06"
+      },
+      "note": "Do not infer full generation wall time or GPU generation"
+    },
+    {
+      "check": "Upstream PARPi independence",
+      "status": "partial",
+      "observed": "375 adjusted official test rows; pretraining data independence not proven",
+      "source_paths": [
+        "experiment/b1_1/validation.json"
+      ],
+      "source_sha256": {
+        "experiment/b1_1/validation.json": "d701d52aaf20595948a3d35a2f9ec94726babdaf33e6f08c41ba8f2363e1e680"
+      },
+      "note": ""
+    }
+  ]
+}

@@ -1,0 +1,206 @@
+{
+  "strategies": [
+    {
+      "strategy": "A_existing",
+      "n": 2000,
+      "primary": 1000,
+      "reserve": 1000,
+      "review_count": 1963,
+      "review_fraction": 0.9815,
+      "all_three_below_0_5": 37,
+      "unique_scaffolds": 1768,
+      "overlap_with_existing_count": 2000,
+      "overlap_with_existing_fraction": 1.0,
+      "known_parpi_activity_count": 3,
+      "official_upstream_train_overlap_count": 9,
+      "curated_train_overlap_count": 3,
+      "curated_val_or_test_overlap_count": 0,
+      "metrics": {
+        "rf_pic50": {
+          "median": 7.03267299618053,
+          "q1": 6.971598126054806,
+          "q3": 7.11913447218415
+        },
+        "esol_mlp_log_mol_l": {
+          "median": -4.5365505,
+          "q1": -5.0296383,
+          "q3": -4.019597275
+        },
+        "admet_Solubility_AqSolDB": {
+          "median": -4.242012,
+          "q1": -4.7889199,
+          "q3": -3.5593887250000003
+        },
+        "admet_HIA_Hou": {
+          "median": 0.99910145,
+          "q1": 0.996125535,
+          "q3": 0.99983084
+        }
+      }
+    },
+    {
+      "strategy": "B_risk_weighted",
+      "n": 2000,
+      "primary": 1000,
+      "reserve": 1000,
+      "review_count": 1877,
+      "review_fraction": 0.9385,
+      "all_three_below_0_5": 123,
+      "unique_scaffolds": 1777,
+      "overlap_with_existing_count": 1523,
+      "overlap_with_existing_fraction": 0.7615,
+      "known_parpi_activity_count": 2,
+      "official_upstream_train_overlap_count": 7,
+      "curated_train_overlap_count": 2,
+      "curated_val_or_test_overlap_count": 0,
+      "metrics": {
+        "rf_pic50": {
+          "median": 7.007212389074255,
+          "q1": 6.93613029001828,
+          "q3": 7.098145294543647
+        },
+        "esol_mlp_log_mol_l": {
+          "median": -4.3689335,
+          "q1": -4.89418755,
+          "q3": -3.81488995
+        },
+        "admet_Solubility_AqSolDB": {
+          "median": -3.9371834999999997,
+          "q1": -4.6150663750000005,
+          "q3": -3.14340435
+        },
+        "admet_HIA_Hou": {
+          "median": 0.998878005,
+          "q1": 0.9937726,
+          "q3": 0.999827065
+        }
+      }
+    },
+    {
+      "strategy": "C_strict_0_3",
+      "n": 433,
+      "primary": 433,
+      "reserve": 0,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "all_three_below_0_5": 433,
+      "unique_scaffolds": 367,
+      "overlap_with_existing_count": 10,
+      "overlap_with_existing_fraction": 0.023094688221709007,
+      "known_parpi_activity_count": 0,
+      "official_upstream_train_overlap_count": 0,
+      "curated_train_overlap_count": 0,
+      "curated_val_or_test_overlap_count": 0,
+      "metrics": {
+        "rf_pic50": {
+          "median": 6.651759927196456,
+          "q1": 6.531683668257309,
+          "q3": 6.724335579595322
+        },
+        "esol_mlp_log_mol_l": {
+          "median": -2.9106543,
+          "q1": -3.6991417,
+          "q3": -2.025051
+        },
+        "admet_Solubility_AqSolDB": {
+          "median": -1.9385376,
+          "q1": -2.5742984,
+          "q3": -1.2205988
+        },
+        "admet_HIA_Hou": {
+          "median": 0.38976353,
+          "q1": 0.06231349,
+          "q3": 0.98839724
+        }
+      }
+    },
+    {
+      "strategy": "C_strict_0_5",
+      "n": 1582,
+      "primary": 1000,
+      "reserve": 582,
+      "review_count": 0,
+      "review_fraction": 0.0,
+      "all_three_below_0_5": 1582,
+      "unique_scaffolds": 1309,
+      "overlap_with_existing_count": 37,
+      "overlap_with_existing_fraction": 0.02338811630847029,
+      "known_parpi_activity_count": 0,
+      "official_upstream_train_overlap_count": 0,
+      "curated_train_overlap_count": 0,
+      "curated_val_or_test_overlap_count": 0,
+      "metrics": {
+        "rf_pic50": {
+          "median": 6.641816145162318,
+          "q1": 6.5354690159655195,
+          "q3": 6.732014367110688
+        },
+        "esol_mlp_log_mol_l": {
+          "median": -3.54259315,
+          "q1": -4.23388995,
+          "q3": -2.641241
+        },
+        "admet_Solubility_AqSolDB": {
+          "median": -2.5222401999999997,
+          "q1": -3.378278725,
+          "q3": -1.6110124
+        },
+        "admet_HIA_Hou": {
+          "median": 0.799836985,
+          "q1": 0.218603255,
+          "q3": 0.9990437
+        }
+      }
+    },
+    {
+      "strategy": "C_strict_0_7",
+      "n": 2000,
+      "primary": 1000,
+      "reserve": 1000,
+      "review_count": 1197,
+      "review_fraction": 0.5985,
+      "all_three_below_0_5": 803,
+      "unique_scaffolds": 1736,
+      "overlap_with_existing_count": 150,
+      "overlap_with_existing_fraction": 0.075,
+      "known_parpi_activity_count": 0,
+      "official_upstream_train_overlap_count": 0,
+      "curated_train_overlap_count": 0,
+      "curated_val_or_test_overlap_count": 0,
+      "metrics": {
+        "rf_pic50": {
+          "median": 6.736134026843528,
+          "q1": 6.682572064759191,
+          "q3": 6.8067971459818
+        },
+        "esol_mlp_log_mol_l": {
+          "median": -3.8643643,
+          "q1": -4.534105575,
+          "q3": -3.1058676
+        },
+        "admet_Solubility_AqSolDB": {
+          "median": -2.97760405,
+          "q1": -3.908376725,
+          "q3": -2.1199043499999997
+        },
+        "admet_HIA_Hou": {
+          "median": 0.98355335,
+          "q1": 0.651191455,
+          "q3": 0.999716075
+        }
+      }
+    }
+  ],
+  "strict_eligible_counts": {
+    "0.3": 604,
+    "0.5": 2213,
+    "0.7": 5089
+  },
+  "method": {
+    "A": "RF .75 + ESOL .15 + HIA .10",
+    "B": "RF .60 + ESOL .12 + HIA .08 + mean(1 - full_30000_raw_toxicity_percentile) .20",
+    "C": "All AMES/hERG/DILI raw probabilities below threshold; A ranking among eligible; no forced fill",
+    "percentile_reference": "all 30000 C-1 shortlist compounds",
+    "diversity": "80% priority + 20% new scaffold, maximum two per scaffold across primary and reserve"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "candidates": 2000,
+  "success": 1159,
+  "failed": 841,
+  "unprocessed": 0,
+  "duplicate_candidate_id": 0,
+  "duplicate_structure": 0,
+  "integrated_rows": 1159,
+  "pose_rows_validated": 10431,
+  "dock_logs_checked": 1165,
+  "command_variants": 1,
+  "receptor_sha256": "6f61d608b6f18ec281e788974aee70781ca33124b7b81a99cba1649132bcf9ff",
+  "crystal_sha256": "8d510c7df08f8f2466d5d5aca7754850da51d458f7ca3ba742ac8556fe735127",
+  "candidate_sha256": "0ac159dce30f6ba72029b76b7daf880d58053d9b2a291574835d7758c1a5ab8d",
+  "integrated_sha256": "8120f2351143f7f5ce827b68508c208c38ab744f3004a781794eeeeca3c751ad",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "setting_match_A3": true,
+  "no_success_recomputed": true
+}

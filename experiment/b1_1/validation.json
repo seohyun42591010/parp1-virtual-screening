@@ -1,0 +1,118 @@
+{
+  "status": "partial",
+  "zip_match": true,
+  "parpi_adjusted": {
+    "removed": 3,
+    "rows": 375,
+    "positive": 309,
+    "negative": 66,
+    "positive_prevalence_ap_baseline": 0.824,
+    "roc_auc": 0.7716730410905168,
+    "average_precision": 0.9308584251503087,
+    "balanced_accuracy": 0.6488673139158576,
+    "f1": 0.9155145929339478,
+    "sensitivity": 0.9644012944983819,
+    "specificity": 0.3333333333333333,
+    "confusion": {
+      "tn": 22,
+      "fp": 44,
+      "fn": 11,
+      "tp": 298
+    }
+  },
+  "baseline": {
+    "train_mean": {
+      "val": {
+        "rmse": 1.1562216727872245,
+        "mae": 0.9426489345477456,
+        "r2": -0.013736297373987405,
+        "spearman": NaN
+      },
+      "test": {
+        "rmse": 1.574770228361241,
+        "mae": 1.3920953131361544,
+        "r2": -0.3060202639766345,
+        "spearman": NaN
+      }
+    },
+    "morgan_rf": {
+      "val": {
+        "rmse": 0.6397264386206,
+        "mae": 0.42101143437845046,
+        "r2": 0.6896645526787262,
+        "spearman": 0.7954322071694718
+      },
+      "test": {
+        "rmse": 1.0058172390094566,
+        "mae": 0.7814154083935232,
+        "r2": 0.467212933452107,
+        "spearman": 0.6960191960354052
+      }
+    }
+  },
+  "chemprop": {
+    "val": {
+      "n": 47,
+      "rmse": 0.9100338094318653,
+      "mae": 0.6341443114371316,
+      "r2": 0.3720026077307834,
+      "spearman": 0.6099450718492956
+    },
+    "test": {
+      "n": 47,
+      "rmse": 1.3038422862111796,
+      "mae": 1.058319337433963,
+      "r2": 0.1047060536018557,
+      "spearman": 0.5853545722431003,
+      "rmse_bootstrap_95pct_compound_ci": [
+        1.0673870569722737,
+        1.529789910951623
+      ]
+    },
+    "checkpoint": {
+      "path": "experiment\\activity\\b1_1\\chemprop_run\\model_0\\checkpoints\\best-epoch=28-val_loss=0.65.ckpt",
+      "sha256": "6a7c36e802374424d110abafa1ab8eae52dd950f76cfb8446cfdc1777bdb4504",
+      "bytes": 858069
+    }
+  },
+  "chemprop_train_exit": "exit=1 seconds=12.454338",
+  "chemprop_checkpoint_and_gpu_predict_verified": true,
+  "esol_mlp": {
+    "model": "descriptor MLP 8-64-32-1",
+    "dataset": "DeepChem Delaney ESOL, measured log solubility in mols per litre",
+    "dataset_url": "https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/delaney-processed.csv",
+    "dataset_rows": 1128,
+    "split": {
+      "train": 738,
+      "val": 323,
+      "test": 67,
+      "scaffold_disjoint": true
+    },
+    "scaling": "features StandardScaler and labels mean/std fitted on train only",
+    "seed": 42,
+    "best_epoch": 18,
+    "metrics": {
+      "val": {
+        "n": 323,
+        "rmse": 0.7287268856433153,
+        "mae": 0.5711489915847778,
+        "r2": 0.8017382621765137,
+        "mean_baseline_rmse": 1.6786866171671144
+      },
+      "test": {
+        "n": 67,
+        "rmse": 0.706828683740563,
+        "mae": 0.5550646781921387,
+        "r2": 0.8606857657432556,
+        "mean_baseline_rmse": 1.8975672176097407
+      }
+    },
+    "checkpoint_sha256": "131b582003e26ae3d40d748582217c9577757cb2c43a6742f79b01220ac9cefe",
+    "smoke_count": 10,
+    "note": "ADMET-AI and ESOL datasets/endpoints differ; comparison is not experimental accuracy."
+  },
+  "esol_checkpoint_reload_verified": true,
+  "dgl_pretrained_unavailable": "DNS data.dgl.ai",
+  "b2_ready": true,
+  "b2_started": false
+}

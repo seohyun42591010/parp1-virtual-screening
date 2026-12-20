@@ -1,0 +1,47 @@
+{
+  "ETKDG_embed_failed": {
+    "n": 73,
+    "renormalization_matches": 73,
+    "original_unassigned_tetra": 0,
+    "parent_unassigned_tetra": 0,
+    "original_unassigned_double": 0,
+    "parent_unassigned_double": 0,
+    "new_potential_double_after_normalization": 0
+  },
+  "SDF_structure_mismatch": {
+    "n": 60,
+    "renormalization_matches": 60,
+    "original_unassigned_tetra": 0,
+    "parent_unassigned_tetra": 0,
+    "original_unassigned_double": 0,
+    "parent_unassigned_double": 0,
+    "new_potential_double_after_normalization": 0
+  },
+  "output_validation_invalid_pose_sdf": {
+    "n": 3,
+    "renormalization_matches": 3,
+    "original_unassigned_tetra": 0,
+    "parent_unassigned_tetra": 0,
+    "original_unassigned_double": 0,
+    "parent_unassigned_double": 0,
+    "new_potential_double_after_normalization": 0
+  },
+  "unassigned_double_bond_stereo": {
+    "n": 69,
+    "renormalization_matches": 69,
+    "original_unassigned_tetra": 0,
+    "parent_unassigned_tetra": 0,
+    "original_unassigned_double": 67,
+    "parent_unassigned_double": 69,
+    "new_potential_double_after_normalization": 2
+  },
+  "unassigned_tetrahedral_stereo": {
+    "n": 636,
+    "renormalization_matches": 636,
+    "original_unassigned_tetra": 636,
+    "parent_unassigned_tetra": 636,
+    "original_unassigned_double": 37,
+    "parent_unassigned_double": 37,
+    "new_potential_double_after_normalization": 0
+  }
+}

@@ -1,0 +1,65 @@
+[
+  {
+    "compound_id": "OLAPARIB",
+    "input_sha256": "77cba048b02474563de69c254e64b1ca371262626c9ab43e12d18cf4098ef459",
+    "pose_sha256": "e0f2c67db18cf50a7f43cc239ff6b4ee566e40f08b7c91efcea3ba1fe358648f",
+    "input_heavy_atoms": 32,
+    "output_heavy_atoms": 32,
+    "exact_isomeric_structure_match": true,
+    "status": "reused_A3_seed42_same_input_and_config",
+    "top1": {
+      "affinity_kcal_mol": -13.43104,
+      "CNNscore": 0.9454493523,
+      "CNNaffinity": 7.7073197365
+    },
+    "elapsed_s": 8.0452611
+  },
+  {
+    "compound_id": "NIRAPARIB",
+    "input_sha256": "d7cf26ea0b8c7165206628a7144307df46b9c7e28cd1d2a2b97f44d2ae9a0b3d",
+    "pose_sha256": "74404462db5db3ad51cabcccff3177145c6041dd8dfedd8ff0b37abc5ca5b607",
+    "input_heavy_atoms": 24,
+    "output_heavy_atoms": 24,
+    "exact_isomeric_structure_match": true,
+    "status": "success",
+    "top1": {
+      "pose": 1,
+      "affinity_kcal_mol": -9.98755,
+      "CNNscore": 0.8182635903,
+      "CNNaffinity": 6.6574668884
+    },
+    "elapsed_s": 6.686999999976251
+  },
+  {
+    "compound_id": "RUCAPARIB",
+    "input_sha256": "4f29c547476b0c996213bcce097ad9c5a789a1a754986368163604d90a5b32b0",
+    "pose_sha256": "80eb7797d69b1c74f3a5ae73449d9439647bf3c5c7681cd3d41f0ef651a76bfe",
+    "input_heavy_atoms": 24,
+    "output_heavy_atoms": 24,
+    "exact_isomeric_structure_match": true,
+    "status": "success",
+    "top1": {
+      "pose": 1,
+      "affinity_kcal_mol": -9.57225,
+      "CNNscore": 0.947889328,
+      "CNNaffinity": 7.2533721924
+    },
+    "elapsed_s": 6.73399999999674
+  },
+  {
+    "compound_id": "TALAZOPARIB",
+    "input_sha256": "39d8193564b8c265c38a8db13876f1194ff4c0c406bb87da0a676055e501d3a3",
+    "pose_sha256": "f45a11a059f6f7e404bd57bbbb91db795a217604ca9be25024bf3e3bee5e449d",
+    "input_heavy_atoms": 28,
+    "output_heavy_atoms": 28,
+    "exact_isomeric_structure_match": true,
+    "status": "success",
+    "top1": {
+      "pose": 1,
+      "affinity_kcal_mol": -11.92354,
+      "CNNscore": 0.9611265063,
+      "CNNaffinity": 7.758102417
+    },
+    "elapsed_s": 4.592999999993481
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "groups": {
+    "train": 200,
+    "val": 25,
+    "test": 25
+  },
+  "rmse": [
+    [
+      "1.156",
+      "1.575"
+    ],
+    [
+      "0.640",
+      "1.006"
+    ],
+    [
+      "0.910",
+      "1.304"
+    ]
+  ],
+  "redock": {
+    "top1_rmsd_A": [
+      1.013480768040272,
+      1.0246050804761317,
+      1.0262886498507617
+    ],
+    "top1_affinity_kcal_mol": [
+      -13.44026,
+      -13.43104,
+      -13.41353
+    ],
+    "top1_CNNscore": [
+      0.9454493523,
+      0.9475545287,
+      0.948167026
+    ],
+    "top1_CNNaffinity": [
+      7.7073197365,
+      7.7115039825,
+      7.7335357666
+    ]
+  },
+  "qc_excluded_unique": {
+    "seed_duplicate": 1,
+    "lipinski": 1
+  },
+  "prep_failures": {
+    "unassigned_tetrahedral_stereo": 30,
+    "ETKDG_embed_failed": 10,
+    "unassigned_double_bond_stereo": 2
+  },
+  "seed_totals": [
+    [
+      "C3B0014",
+      983,
+      "98.3%",
+      300,
+      "30.5%",
+      39,
+      1
+    ],
+    [
+      "C3B0751",
+      988,
+      "98.8%",
+      356,
+      "36.0%",
+      35,
+      3
+    ],
+    [
+      "C3C0251",
+      390,
+      "39.0%",
+      353,
+      "90.5%",
+      34,
+      1
+    ]
+  ],
+  "original_matches": [
+    11,
+    10
+  ],
+  "candidate_overlap": 0,
+  "source_sha256": {
+    "experiment/activity/b1/eligible_activities.jsonl": "20e516df1327cf54ad88587b05849426323240c16b7a129ef452cb0c07068245",
+    "experiment/activity/b1/parp1_curated.csv": "4d9aa32425bcdc5166c53aca09c85fb44b0a06c0ff3c6bd5f1c202aa6c937de7",
+    "experiment/activity/b1/parp1_activity_raw.jsonl": "d194b3e610c7f6785117f33e42e0457bd7313d15a05a6ff2a776a0a567231fbf",
+    "experiment/b1_1/validation.json": "d701d52aaf20595948a3d35a2f9ec94726babdaf33e6f08c41ba8f2363e1e680",
+    "experiment/c1/validation.json": "14d77c28618022a8a3948ca21feda3a5224c143703c7ac0c8cba94bbdb4860e4",
+    "experiment/c2_1/selection_comparison.json": "d6acc62f53e851db96a5742ef7d6e461a25a5294ce456320d1645e6b51d6f6ac",
+    "experiment/docking/a3/redock_summary.csv": "b45bcc9c716671697f0581f9b6c80aa28e873824e217d484e86c7d939151ce3b",
+    "experiment/d1/final_candidates.csv": "c945be360899900072eb1c736efac7f2522ed2803cb98c4fffc66df51c5d4ec4",
+    "experiment/d2_1/candidate_comparison.csv": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6",
+    "experiment/e1/candidate_summary.csv": "d240cd4093d5335d806a82a5f4d41fd5e74bcfe014a80b9acf614c7cfc8de28f",
+    "experiment/generation/d2/full/normalized.csv": "d2e733ee832c9345cff057160dae79f43207a8f982b13fe6d3138618ddd03df3",
+    "experiment/generation/d2/full/docking.csv": "ac17b840ba698151490e1ad6aaa1e870dc62be2a5eccdbb4df9ad4382441a0b1",
+    "experiment/generation/d2/full/selection.csv": "b76fae5b6d6528543b147fd4816964bbe06773ff18841cd99466565f97a5c7bc",
+    "experiment/generation/d2/full/novelty.json": "c6e39fc2f07a7b8eb6975ea7c8c52f0b5705556516faf8a822b9ca251cc181ce",
+    "experiment/generation/d2/full/predictions.csv": "d8c4c3e280705ed6d21e6d26ae1445d01955de333cd60acab3fe6330c5296775",
+    "experiment/generation/d2/full/final_candidates.csv": "1007874ce5df9391fb66f95c4ed7d0b7969bb31a87d4d2c8abb227a8da66e84f",
+    "experiment/d1/pose_contact_review.json": "fe6f065ae5a10f92c132d28fc1b052405bcbf0d6e6fd0d37603973061ffd7bd2",
+    "experiment/c3_1/failure_reasons.csv": "e37852a10b97ffa10f2e7b36980662b98d24de2c6f3d50458fd25bc111365f52",
+    "data/reference/7kk4/olaparib_crystal_A.sdf": "8d510c7df08f8f2466d5d5aca7754850da51d458f7ca3ba742ac8556fe735127",
+    "experiment/docking/a3/redock_seed42.sdf": "e0f2c67db18cf50a7f43cc239ff6b4ee566e40f08b7c91efcea3ba1fe358648f",
+    "experiment/docking/c3/full/poses/C3B0014.sdf": "772402fe5137fc4db78b86f4f0844a153e0d94127f8f40d63b0dc81383501343",
+    "configs/d1_selection.json": "3c54d78fbafdde0c41d0b5beac9286a72c907d7e9d8d99c77736f1dfa6571bc5",
+    "configs/c1_screening.json": "4724ffb0b4764aad74a57cb4ce6af036004ce566c8c9d7c29f21c9ba02df844a",
+    "scripts/curate_parp1_b1.py": "50683a2cee3020845282ab0bf2690c5286d1431a3d2651144c3df025d4e9e2aa",
+    "scripts/d2_pipeline.py": "db3959aa8e203b4afefd4280b57af1200d92c94067dd555cd0272e429001cc76",
+    "scripts/finalize_d1.py": "6a4ed539e6724d6f702be9d76ecc738f1b2d8118bf14f7c93c4048b47f28436d",
+    "scripts/analyze_c2_1.py": "bbca3fb955cfcd93fe41a13f39e6f16a57a566a2024ba720ad9a0d5498d3febe",
+    "scripts/c1_pipeline.py": "ed2ae258cd3a7321b713a19d84ae1aadbed69286a46d5b28da7fcb2d51453eda",
+    "scripts/prepare_a3.py": "2388900870368ce5c02ae1d44775b6f744c587262e77f8e02f0496b80b0706e8",
+    "experiment/e3_3/build_assets.py": "e1b64669d0025513457a389e384b16bf567c4afa6298197407a1b49a11b9b7ae"
+  }
+}

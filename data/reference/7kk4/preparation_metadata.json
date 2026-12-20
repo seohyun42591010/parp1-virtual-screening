@@ -1,0 +1,92 @@
+{
+  "chains_atom_records": {
+    "A": 2684,
+    "B": 2693
+  },
+  "hetero_atom_counts": {
+    "('A', '09L')": 32,
+    "('B', '09L')": 32,
+    "('A', 'HOH')": 83,
+    "('B', 'HOH')": 77
+  },
+  "ligand_09L_instances": {
+    "A": {
+      "residue": "9001",
+      "heavy_atoms": 32,
+      "occupancy_min": 1.0,
+      "occupancy_max": 1.0,
+      "altlocs": [
+        " "
+      ]
+    },
+    "B": {
+      "residue": "9001",
+      "heavy_atoms": 32,
+      "occupancy_min": 1.0,
+      "occupancy_max": 1.0,
+      "altlocs": [
+        " "
+      ]
+    }
+  },
+  "selected_author_chain": "A",
+  "selected_09L_residue": "A9001",
+  "crystal_heavy_atoms": 32,
+  "ligand_smiles": "O=C(c1cc(Cc2n[nH]c(=O)c3ccccc23)ccc1F)N1CCN(C(=O)C2CC2)CC1",
+  "ligand_bounds_min": [
+    -12.532,
+    -1.747,
+    24.045
+  ],
+  "ligand_bounds_max": [
+    -6.382,
+    12.464,
+    28.514
+  ],
+  "ligand_center": [
+    -9.457,
+    5.3585,
+    26.2795
+  ],
+  "box_size_add4": [
+    14.15,
+    22.211,
+    12.468999999999998
+  ],
+  "water_ions_removed": true,
+  "missing_residues_note": "See original PDB REMARK 465; no structure reconstruction",
+  "atom_names_order": [
+    "CAJ",
+    "CAK",
+    "CAI",
+    "CAL",
+    "OAB",
+    "NAE",
+    "CAM",
+    "CAO",
+    "CAN",
+    "CAP",
+    "NAF",
+    "CAQ",
+    "OAC",
+    "CAR",
+    "CAS",
+    "CAU",
+    "FAA",
+    "CAX",
+    "CAW",
+    "CAT",
+    "CAV",
+    "CAY",
+    "CAZ",
+    "CBB",
+    "CBE",
+    "CBF",
+    "CBD",
+    "CBA",
+    "CBC",
+    "OAD",
+    "NAH",
+    "NAG"
+  ]
+}

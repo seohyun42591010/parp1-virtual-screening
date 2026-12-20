@@ -1,0 +1,51 @@
+{
+  "created_utc": "2026-12-18T21:35:33.947437+00:00",
+  "zip": {
+    "status": "success",
+    "sha256": "fc7552122ff73bde8e7483ade70959aaede2b8c9e7998c4585812f2309d82416",
+    "member_matches_existing_txt": true,
+    "rows": 2897819
+  },
+  "parpi": {
+    "status": "success",
+    "source_prediction_reused": "experiment/activity/b1/official_test_evaluated.csv",
+    "adjusted_metrics": "experiment/activity/b1_1/parpi_overlap_adjusted_metrics.json"
+  },
+  "chemprop": {
+    "status": "partial",
+    "version": "2.3.1",
+    "torch": "2.3.1+cu121",
+    "gpu": true,
+    "fixed_split_source": "experiment/activity/b1/parp1_curated.csv",
+    "input": "experiment/activity/b1_1/chemprop_fixed_split.csv",
+    "epochs_max": 30,
+    "seed": 42,
+    "checkpoint": {
+      "path": "experiment\\activity\\b1_1\\chemprop_run\\model_0\\checkpoints\\best-epoch=28-val_loss=0.65.ckpt",
+      "sha256": "6a7c36e802374424d110abafa1ab8eae52dd950f76cfb8446cfdc1777bdb4504",
+      "bytes": 858069
+    },
+    "train_exit": "exit=1 seconds=12.454338",
+    "train_error": "Windows cp949 Rich progress rendering after epoch 29; checkpoint saved; later GPU predict exit 0",
+    "test_prediction": "experiment/activity/b1_1/chemprop_test_pred.csv",
+    "smoke_mapping": "experiment/activity/b1_1/chemprop_smoke_mapped.csv"
+  },
+  "solubility": {
+    "status": "success",
+    "dataset_url": "https://raw.githubusercontent.com/deepchem/deepchem/master/datasets/delaney-processed.csv",
+    "dataset_sha256": "8c06a76f0c6487d29ab0f903e6a7a7139f189ab3c1178f159c8be8964602f189",
+    "model_sha256": "131b582003e26ae3d40d748582217c9577757cb2c43a6742f79b01220ac9cefe",
+    "reload": {
+      "status": "success",
+      "olaparib_reloaded_prediction": -4.0456508816130565,
+      "matches_training_process_prediction": true,
+      "input_count": 10
+    },
+    "model": "descriptor MLP, logS mol/L"
+  },
+  "dgl_pretrained_attempt": {
+    "status": "blocked",
+    "reason": "data.dgl.ai DNS resolution failed; no pretrained checkpoint obtained"
+  },
+  "phase_b2_started": false
+}

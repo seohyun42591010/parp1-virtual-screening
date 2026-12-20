@@ -1,0 +1,18 @@
+{
+  "run_id": "d2_mol2mol_medium_v1",
+  "seed_ids": ["C3B0014", "C3B0751", "C3C0251"],
+  "pilot_blocks": 1,
+  "pilot_per_block": 20,
+  "full_blocks": 4,
+  "full_per_block": 250,
+  "rng_base": 20261219,
+  "predict_chunk": 16,
+  "pilot_dock_per_seed": 2,
+  "full_dock_per_seed": 50,
+  "max_commit_fraction": 0.8,
+  "min_disk_gb": 10,
+  "novelty": "Full original TXT streaming is a separate required user-run stage before completed full interpretation",
+  "sampling": "Mol2Mol multinomial temperature 1.0; unique_molecules false; randomize_smiles false (prior overrides true)",
+  "device": "cpu",
+  "docking": "C-3 validated image/receptor/autobox, sequential calls at 8 threads per call"
+}

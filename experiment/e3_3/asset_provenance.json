@@ -1,0 +1,72 @@
+{
+  "manifest_sha256": "da29c226cd0e2d27bb2cc318bf4189191d7352c97dc253bcc7b8835cc73dc200",
+  "assets": [
+    {
+      "id": "D1",
+      "file": "experiment/e3_3/D1.png",
+      "sha256": "36de0538d992d62968fdd5a05056bbdf556a65921bb6aa11a8401535b3eb0c5d",
+      "sources": {
+        "experiment/e1/candidate_summary.csv": "d240cd4093d5335d806a82a5f4d41fd5e74bcfe014a80b9acf614c7cfc8de28f",
+        "experiment/d1/final_candidates.csv": "c945be360899900072eb1c736efac7f2522ed2803cb98c4fffc66df51c5d4ec4"
+      },
+      "transform": "최종 후보 2D 구조와 ID",
+      "code": "experiment/e3_3/build_assets.py"
+    },
+    {
+      "id": "D2",
+      "file": "experiment/e3_3/D2.png",
+      "sha256": "bb79fa1eef88ce2938ca7c07c4494bc38bd722e9dff1e8519668630ae80af3f3",
+      "sources": {
+        "experiment/e1/candidate_summary.csv": "d240cd4093d5335d806a82a5f4d41fd5e74bcfe014a80b9acf614c7cfc8de28f",
+        "experiment/d2_1/candidate_comparison.csv": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6"
+      },
+      "transform": "최종 후보 2D 구조와 ID",
+      "code": "experiment/e3_3/build_assets.py"
+    },
+    {
+      "id": "RMSE",
+      "file": "experiment/figures/e3_1/b1_pic50_model_comparison.png",
+      "sha256": "a64151c9a88f35d1c49a86271df259807d9f4f9ed03e2ba24135727f88466a4c",
+      "sources": {
+        "experiment/b1_1/validation.json": "d701d52aaf20595948a3d35a2f9ec94726babdaf33e6f08c41ba8f2363e1e680"
+      },
+      "transform": "동일 pIC50 과제 검증·시험 RMSE",
+      "code": "scripts/build_e3_1_assets.py"
+    },
+    {
+      "id": "delta",
+      "file": "experiment/figures/e3_1/d2_seed_changes.png",
+      "sha256": "8c55da8c318397e17a1f18d42cbfa8156316a76e384d79888c0112837ed161cc",
+      "sources": {
+        "experiment/d2_1/candidate_comparison.csv": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6"
+      },
+      "transform": "후보−출발 분자의 RF, ESOL, Affinity 세 패널",
+      "code": "scripts/build_e3_1_assets.py"
+    },
+    {
+      "id": "flow",
+      "file": "experiment/e3_3/flow.png",
+      "sha256": "1dc634b0b566759411b92e8ec1682fe16e07a5d8266b5ac745824637f237969c",
+      "sources": {
+        "experiment/e1/key_results.csv": "387d5d2c3c8387f58d7692827047fdcc8873c896dec81edf412b30cf26eb13c1",
+        "experiment/c1/validation.json": "14d77c28618022a8a3948ca21feda3a5224c143703c7ac0c8cba94bbdb4860e4"
+      },
+      "transform": "두 선별 경로와 분모",
+      "code": "experiment/e3_3/build_assets.py"
+    },
+    {
+      "id": "pose",
+      "file": "experiment/e3_3/pose.png",
+      "sha256": "b9fb91939c0f9de5ed83f7f630a6618f5c6ca6127c6fdd4dcb973f3f6d6bc3bc",
+      "sources": {
+        "data/reference/7kk4/olaparib_crystal_A.sdf": "8d510c7df08f8f2466d5d5aca7754850da51d458f7ca3ba742ac8556fe735127",
+        "experiment/docking/a3/redock_seed42.sdf": "e0f2c67db18cf50a7f43cc239ff6b4ee566e40f08b7c91efcea3ba1fe358648f",
+        "experiment/docking/c3/full/poses/C3B0014.sdf": "772402fe5137fc4db78b86f4f0844a153e0d94127f8f40d63b0dc81383501343",
+        "experiment/docking/a3/redock_summary.csv": "b45bcc9c716671697f0581f9b6c80aa28e873824e217d484e86c7d939151ce3b",
+        "experiment/d1/pose_contact_review.json": "fe6f065ae5a10f92c132d28fc1b052405bcbf0d6e6fd0d37603973061ffd7bd2"
+      },
+      "transform": "7KK4 결정 09L 점선 대비 seed 42 및 C3B0014 top1 실선. 원좌표 xy 투영",
+      "code": "experiment/e3_3/build_assets.py"
+    }
+  ]
+}

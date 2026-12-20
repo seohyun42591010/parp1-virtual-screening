@@ -1,0 +1,25 @@
+{
+  "version": "D1_frozen_1",
+  "input_sha256": {
+    "integrated_top1_csv": "8120f2351143f7f5ce827b68508c208c38ab744f3004a781794eeeeca3c751ad",
+    "candidates_2000_csv": "0ac159dce30f6ba72029b76b7daf880d58053d9b2a291574835d7758c1a5ab8d",
+    "c2_predictions_csv": "1ef36026b99016e8607c270f924eab05543d1911300da3f32c7d4703a09bb94e"
+  },
+  "population": "1159 validated C3 top1 success receipts; complete finite cases only",
+  "top1": "first GNINA pose sorted by default CNNscore; use all three scores from this pose",
+  "eligibility": {"verified_receipt_and_pose": true, "required_finite_values": true, "cnnscore_priority": 0.5, "cnnscore_sensitivity": [0.3, 0.5, 0.7], "strict_risk_raw_below": 0.5},
+  "percentile": "pandas rank(method=average,pct=True) within the same complete 1159 cohort; reverse lower-is-better values",
+  "direction": {"rf_pic50": "higher", "top1_CNNaffinity": "higher", "top1_affinity_kcal_mol": "lower", "top1_CNNscore": "higher", "esol_mlp_log_mol_l": "higher", "admet_HIA_Hou": "higher", "admet_AMES": "lower", "admet_hERG": "lower", "admet_DILI": "lower"},
+  "toxicity_favorable": "mean reverse percentile of raw AMES, hERG, DILI",
+  "weights": {
+    "base": {"top1_CNNaffinity": 0.20, "top1_affinity_kcal_mol": 0.10, "top1_CNNscore": 0.05, "rf_pic50": 0.30, "esol_mlp_log_mol_l": 0.10, "admet_HIA_Hou": 0.05, "toxicity_favorable": 0.20},
+    "activity": {"top1_CNNaffinity": 0.22857142857142856, "top1_affinity_kcal_mol": 0.11428571428571428, "top1_CNNscore": 0.05714285714285714, "rf_pic50": 0.40, "esol_mlp_log_mol_l": 0.075, "admet_HIA_Hou": 0.025, "toxicity_favorable": 0.10},
+    "toxicity": {"top1_CNNaffinity": 0.17142857142857143, "top1_affinity_kcal_mol": 0.08571428571428572, "top1_CNNscore": 0.04285714285714286, "rf_pic50": 0.25, "esol_mlp_log_mol_l": 0.10, "admet_HIA_Hou": 0.05, "toxicity_favorable": 0.30}
+  },
+  "tie_break": ["score_desc", "top1_CNNaffinity_desc", "rf_pic50_desc", "candidate_id_asc"],
+  "final_selection": "review highest base-ranked eligible strict-risk candidates first, then activity comparator if justified; max 10; max 2 per nonempty Murcko scaffold; flag pairwise Morgan Tanimoto >=0.85; do not fill quota",
+  "fingerprint": {"type": "Morgan", "radius": 2, "bits": 2048, "use_chirality": true, "metric": "Tanimoto"},
+  "pareto": ["rf_pic50 higher", "top1_CNNaffinity higher", "esol_mlp_log_mol_l higher", "admet_HIA_Hou higher", "max(AMES,hERG,DILI) lower"],
+  "seed": 20261219,
+  "docking_reference": {"image": "gnina/gnina:v1.3.3", "seed": 42, "exhaustiveness": 8, "num_modes": 9, "cnn_scoring": "rescore", "autobox_add": 4, "workers": 2, "threads_per_worker": 8, "max_additional_docking_minutes": 20}
+}

@@ -1,0 +1,806 @@
+{
+  "figures": [
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/a3/crystal_docked_overlay.png",
+      "pixels": [
+        1080,
+        900
+      ],
+      "content": "crystal docked overlay",
+      "source_data": "experiment/docking/a3/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/a3/olaparib_2d.png",
+      "pixels": [
+        700,
+        450
+      ],
+      "content": "olaparib 2d",
+      "source_data": "experiment/docking/a3/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F1",
+      "status": "selected",
+      "file": "experiment/figures/a3/rmsd_by_seed.png",
+      "pixels": [
+        1080,
+        720
+      ],
+      "content": "Three-seed Olaparib redock; symmetry-aware direct-frame RMSD",
+      "source_data": "experiment/docking/a3/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "Target and docking validation",
+      "replacement": "none"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1/data_distribution.png",
+      "pixels": [
+        1700,
+        680
+      ],
+      "content": "data distribution",
+      "source_data": "experiment/b1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1/external_candidate_roc_pr.png",
+      "pixels": [
+        1360,
+        595
+      ],
+      "content": "external candidate roc pr",
+      "source_data": "experiment/b1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1/filter_counts.png",
+      "pixels": [
+        1360,
+        680
+      ],
+      "content": "filter counts",
+      "source_data": "experiment/b1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F2",
+      "status": "selected",
+      "file": "experiment/figures/b1/official_test_roc_pr.png",
+      "pixels": [
+        1360,
+        595
+      ],
+      "content": "PARPi classifier ROC/PR on original 378-row official test; distinguish adjusted 375-row audit",
+      "source_data": "experiment/b1/validation.json; experiment/b1_1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "Model validation",
+      "replacement": "none"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1_1/chemprop_predictions.png",
+      "pixels": [
+        1360,
+        629
+      ],
+      "content": "chemprop predictions",
+      "source_data": "experiment/b1_1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1_1/chemprop_validation_curve.png",
+      "pixels": [
+        1088,
+        816
+      ],
+      "content": "chemprop validation curve",
+      "source_data": "experiment/b1_1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b1_1/solubility_comparison.png",
+      "pixels": [
+        1360,
+        595
+      ],
+      "content": "solubility comparison",
+      "source_data": "experiment/b1_1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/b2/throughput_and_projection.png",
+      "pixels": [
+        2040,
+        595
+      ],
+      "content": "throughput and projection",
+      "source_data": "experiment/benchmark/b2/",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c1/c1_counts_scores.png",
+      "pixels": [
+        2210,
+        595
+      ],
+      "content": "c1 counts scores",
+      "source_data": "experiment/c1/validation.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2/pilot_distributions.png",
+      "pixels": [
+        1760,
+        512
+      ],
+      "content": "pilot distributions",
+      "source_data": "experiment/c2/pilot_statistics.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2_1/01_endpoint_distributions.png",
+      "pixels": [
+        2160,
+        630
+      ],
+      "content": "01 endpoint distributions",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2_1/02_all_vs_existing.png",
+      "pixels": [
+        2160,
+        630
+      ],
+      "content": "02 all vs existing",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F3",
+      "status": "selected",
+      "file": "experiment/figures/c2_1/03_strategy_review_rate.png",
+      "pixels": [
+        1620,
+        720
+      ],
+      "content": "A/B/C predicted risk-flag comparison; thresholds exploratory",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "Selection strategy",
+      "replacement": "none"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2_1/04_activity_toxicity_tradeoff.png",
+      "pixels": [
+        1260,
+        900
+      ],
+      "content": "04 activity toxicity tradeoff",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2_1/05_reference_comparison.png",
+      "pixels": [
+        1260,
+        720
+      ],
+      "content": "05 reference comparison",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c2_1/06_scaffold_diversity.png",
+      "pixels": [
+        1620,
+        720
+      ],
+      "content": "06 scaffold diversity",
+      "source_data": "experiment/c2_1/selection_comparison.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3/candidate_comparison.png",
+      "pixels": [
+        1700,
+        544
+      ],
+      "content": "candidate comparison",
+      "source_data": "experiment/c3/selection_manifest.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3/toxicity_comparison.png",
+      "pixels": [
+        1190,
+        595
+      ],
+      "content": "toxicity comparison",
+      "source_data": "experiment/c3/selection_manifest.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/01_success_failure.png",
+      "pixels": [
+        850,
+        595
+      ],
+      "content": "01 success failure",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F4",
+      "status": "selected",
+      "file": "experiment/figures/c3_1/02_failure_reasons.png",
+      "pixels": [
+        1530,
+        595
+      ],
+      "content": "Docking preparation and output-validation failure causes",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "Docking and missingness",
+      "replacement": "none"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/03_group_success.png",
+      "pixels": [
+        850,
+        595
+      ],
+      "content": "03 group success",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/04_descriptors.png",
+      "pixels": [
+        1870,
+        595
+      ],
+      "content": "04 descriptors",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/05_score_distributions.png",
+      "pixels": [
+        1870,
+        595
+      ],
+      "content": "05 score distributions",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/06_group_scores.png",
+      "pixels": [
+        1870,
+        595
+      ],
+      "content": "06 group scores",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/c3_1/07_rf_vs_docking.png",
+      "pixels": [
+        1530,
+        595
+      ],
+      "content": "07 rf vs docking",
+      "source_data": "experiment/c3_1/phase_c3_1_summary.md",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/01_funnel.png",
+      "pixels": [
+        1600,
+        800
+      ],
+      "content": "01 funnel",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/02_group_comparison.png",
+      "pixels": [
+        2400,
+        700
+      ],
+      "content": "02 group comparison",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/03_tradeoff_pareto.png",
+      "pixels": [
+        1400,
+        800
+      ],
+      "content": "03 tradeoff pareto",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/04_rank_sensitivity.png",
+      "pixels": [
+        1000,
+        1000
+      ],
+      "content": "04 rank sensitivity",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/05_final_features.png",
+      "pixels": [
+        2400,
+        1200
+      ],
+      "content": "05 final features",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F5",
+      "status": "selected",
+      "file": "experiment/figures/d1/06_final_structures.png",
+      "pixels": [
+        990,
+        480
+      ],
+      "content": "Six D-1 structures, group and base rank; ranks include group review",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "D-1 candidates",
+      "replacement": "none"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/07_pose_C3B0014.png",
+      "pixels": [
+        1200,
+        1000
+      ],
+      "content": "07 pose C3B0014",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/07_pose_C3C0251.png",
+      "pixels": [
+        1200,
+        1000
+      ],
+      "content": "07 pose C3C0251",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d1/07_pose_C3C0277.png",
+      "pixels": [
+        1200,
+        1000
+      ],
+      "content": "07 pose C3C0277",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/full/activity_risk.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "activity risk",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/full/activity_solubility.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "activity solubility",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/full/docking.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "docking",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/full/similarity.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "similarity",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/full/structures.png",
+      "pixels": [
+        750,
+        840
+      ],
+      "content": "structures",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/pilot/activity_risk.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "activity risk",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/pilot/activity_solubility.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "activity solubility",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/pilot/docking.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "docking",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/pilot/similarity.png",
+      "pixels": [
+        1050,
+        600
+      ],
+      "content": "similarity",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "",
+      "status": "deferred",
+      "file": "experiment/figures/d2/pilot/structures.png",
+      "pixels": [
+        750,
+        420
+      ],
+      "content": "structures",
+      "source_data": "experiment/generation/d2/full/summary.json",
+      "code": "phase script; consult linked source",
+      "predicted_or_measured": "review_before_use",
+      "units_and_caveat": "deferred for redundancy, density, or narrower question; inspect before replacement",
+      "report_section": "",
+      "replacement": "table or text"
+    },
+    {
+      "id": "F6",
+      "status": "selected",
+      "file": "experiment/figures/e1/d2_final_five_structures.png",
+      "pixels": [
+        1500,
+        680
+      ],
+      "content": "Five final D-2 structures with candidate ID and seed",
+      "source_data": "experiment/d2_1/candidate_comparison.csv",
+      "code": "scripts/build_e1_assets.py",
+      "predicted_or_measured": "predicted_or_computed",
+      "units_and_caveat": "see caption and linked source; verify at final 11pt layout",
+      "report_section": "D-2 candidates",
+      "replacement": "none"
+    }
+  ],
+  "tables": [
+    {
+      "id": "T1",
+      "status": "selected",
+      "file": "experiment/e1/model_inventory.csv",
+      "source_data": "experiment/b1_1/validation.json; experiment/c2_1/phase_c2_1_report.md",
+      "caption": "Seven actual models, role/scope/validation/limits; tasks and units separated",
+      "report_section": "Models"
+    },
+    {
+      "id": "T2",
+      "status": "selected",
+      "file": "experiment/e1/key_results.csv",
+      "source_data": "experiment/c1/validation.json; experiment/c3_1/phase_c3_1_summary.md; experiment/generation/d2/full/summary.json",
+      "caption": "Screening and generation funnel counts with row/key denominators",
+      "report_section": "Workflow"
+    },
+    {
+      "id": "T3",
+      "status": "selected",
+      "file": "experiment/e1/candidate_summary.csv",
+      "source_data": "experiment/d1/final_candidates.csv",
+      "caption": "Six D-1 candidates; selected columns only in report",
+      "report_section": "D-1"
+    },
+    {
+      "id": "T4",
+      "status": "selected",
+      "file": "experiment/d2_1/candidate_comparison.csv",
+      "source_data": "experiment/generation/d2/full/final_candidates.csv",
+      "caption": "Five D-2 candidates and seed-relative changes; Affinity lower is better",
+      "report_section": "D-2"
+    }
+  ]
+}

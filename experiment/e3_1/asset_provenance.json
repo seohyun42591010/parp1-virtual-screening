@@ -1,0 +1,57 @@
+{
+  "code": "scripts/build_e3_1_assets.py",
+  "code_sha256": "a716a3fcae26feff8b8bf792aa633115ddb9f8c089fb46b98212777c2a1ee948",
+  "assets": [
+    {
+      "file": "experiment/figures/e3_1/b1_pic50_model_comparison.png",
+      "sha256": "a64151c9a88f35d1c49a86271df259807d9f4f9ed03e2ba24135727f88466a4c",
+      "pixels": [
+        2250,
+        1020
+      ],
+      "dpi": 300,
+      "sources": [
+        {
+          "file": "experiment/b1_1/validation.json",
+          "sha256": "d701d52aaf20595948a3d35a2f9ec94726babdaf33e6f08c41ba8f2363e1e680"
+        }
+      ],
+      "transformation": "Extract train_mean/Morgan RF/Chemprop validation and test RMSE; no refit",
+      "measurement": "saved computed/model output; no new experiment"
+    },
+    {
+      "file": "experiment/figures/e3_1/selection_strategy_counts.png",
+      "sha256": "b96f42bc18f71392ab4c0e2d74c7c9f3391fcf8d3fb9d9529f1f289d5ec475a2",
+      "pixels": [
+        2250,
+        1020
+      ],
+      "dpi": 300,
+      "sources": [
+        {
+          "file": "experiment/c2_1/selection_comparison.json",
+          "sha256": "d6acc62f53e851db96a5742ef7d6e461a25a5294ce456320d1645e6b51d6f6ac"
+        }
+      ],
+      "transformation": "Extract A, B and C_strict_0_5 n and review_count; overlapping bars",
+      "measurement": "saved computed/model output; no new experiment"
+    },
+    {
+      "file": "experiment/figures/e3_1/d2_seed_changes.png",
+      "sha256": "8c55da8c318397e17a1f18d42cbfa8156316a76e384d79888c0112837ed161cc",
+      "pixels": [
+        2160,
+        2040
+      ],
+      "dpi": 300,
+      "sources": [
+        {
+          "file": "experiment/d2_1/candidate_comparison.csv",
+          "sha256": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6"
+        }
+      ],
+      "transformation": "RF_delta and ESOL_delta as saved; Affinity_candidate minus Affinity_seed",
+      "measurement": "saved computed/model output; no new experiment"
+    }
+  ]
+}

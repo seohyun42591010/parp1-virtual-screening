@@ -1,0 +1,534 @@
+﻿{
+  "status": "partial",
+  "checks": [
+    {
+      "name": "independent_inputs",
+      "status": "pass",
+      "observed": [],
+      "evidence": [
+        "experiment/e3_3/submission_paths.json"
+      ]
+    },
+    {
+      "name": "required_paths",
+      "status": "pass",
+      "observed": {
+        "total": 87,
+        "missing": []
+      },
+      "evidence": [
+        ".gitattributes",
+        ".gitignore",
+        "configs/a3_docking.json",
+        "configs/c1_screening.json",
+        "configs/c3_docking.json",
+        "configs/d1_selection.json",
+        "configs/d2/run.json",
+        "data/reference/7kk4/preparation_metadata.json",
+        "data/reference/7kk4/source_manifest.json",
+        "experiment/a2/model_manifest.json",
+        "experiment/a2_1/validation.json",
+        "experiment/b1/curation_metrics.json",
+        "experiment/b1/validation.json",
+        "experiment/b1_1/library_source_verification.json",
+        "experiment/b1_1/model_manifest.json",
+        "experiment/b1_1/validation.json",
+        "experiment/benchmark/b2/dock_A/summary.json",
+        "experiment/benchmark/b2/dock_B/summary.json",
+        "experiment/benchmark/c1_parallel/results.json",
+        "experiment/c1/validation.json",
+        "experiment/c2/admet_endpoint_metadata.csv",
+        "experiment/c2/validation.json",
+        "experiment/c2_1/chemprop_audit.json",
+        "experiment/c2_1/phase_c2_1_report.md",
+        "experiment/c2_1/selection_comparison.json",
+        "experiment/c3/selection_manifest.json",
+        "experiment/c3_1/failure_reasons.csv",
+        "experiment/c3_1/original_stereo_lineage_summary.json",
+        "experiment/c3_1/phase_c3_1_summary.md",
+        "experiment/c3_1/resources_and_timing.json",
+        "experiment/c3_1/validation.json",
+        "experiment/d1/final_candidates.csv",
+        "experiment/d1/pose_contact_review.json",
+        "experiment/d1/rank_sensitivity.csv",
+        "experiment/d1/reference_comparison.csv",
+        "experiment/d1/reference_docking_validation.json",
+        "experiment/d1/selection_rationale.md",
+        "experiment/d1/validation.json",
+        "experiment/d2_1/candidate_comparison.csv",
+        "experiment/docking/a3/docking_manifest.json",
+        "experiment/docking/a3/redock_summary.csv",
+        "experiment/docking/a3/validation.json",
+        "experiment/e1/candidate_summary.csv",
+        "experiment/e1/corrections.md",
+        "experiment/e1/figure_table_manifest.json",
+        "experiment/e1/key_results.csv",
+        "experiment/e1/model_inventory.csv",
+        "experiment/e1/references_and_licenses.md",
+        "experiment/e1/validation.json",
+        "experiment/e2/validation.json",
+        "experiment/e2_1/verified_references.md",
+        "experiment/e3_1/asset_provenance.json",
+        "experiment/e3_1/figure_table_manifest.json",
+        "experiment/e3_1/input_verification.json",
+        "experiment/e3_1/reference_recheck.md",
+        "experiment/e3_1/validation.json",
+        "experiment/e3_3/README.md",
+        "experiment/e3_3/asset_provenance.json",
+        "experiment/e3_3/build_assets.py",
+        "experiment/e3_3/check_submission.py",
+        "experiment/e3_3/content_checklist.md",
+        "experiment/e3_3/figure_table_manifest.json",
+        "experiment/e3_3/report_blueprint.md",
+        "experiment/e3_3/solar_rebuild_instructions.md",
+        "experiment/e3_3/source_checks.json",
+        "experiment/e3_3/submission_paths.json",
+        "experiment/e3_3/table_sources.json",
+        "experiment/e3_3/test_layout.py",
+        "experiment/e3_3/verified_corrections.md",
+        "experiment/environment/d2/model_manifest.json",
+        "scripts/analyze_c2_1.py",
+        "scripts/build_e3_1_assets.py",
+        "scripts/c1_pipeline.py",
+        "scripts/curate_parp1_b1.py",
+        "scripts/d2_pipeline.py",
+        "scripts/fetch_parp1_b1.py",
+        "scripts/finalize_d1.py",
+        "scripts/prepare_a3.py",
+        "scripts/run_d1_selection.py",
+        "skill/SKILL.md",
+        "skill/references/e3_3_render_and_quality.md",
+        "skill/references/evidence_map.md",
+        "skill/references/figures_and_tables.md",
+        "skill/references/reproducibility.md",
+        "skill/scripts/render_docx.py",
+        "skill/scripts/verify_report_inputs.py",
+        "skill/scripts/verify_report_output.py"
+      ]
+    },
+    {
+      "name": "e3_3_assets",
+      "status": "pass",
+      "observed": {
+        "figures": 6,
+        "tables": 7,
+        "failed": [],
+        "identities": 11
+      },
+      "evidence": [
+        "experiment/e3_3/asset_provenance.json",
+        "experiment/e3_3/table_sources.json"
+      ]
+    },
+    {
+      "name": "e3_3_local_originals",
+      "status": "partial",
+      "observed": [
+        "data/reference/7kk4/olaparib_crystal_A.sdf",
+        "experiment/activity/b1/eligible_activities.jsonl",
+        "experiment/activity/b1/parp1_activity_raw.jsonl",
+        "experiment/activity/b1/parp1_curated.csv",
+        "experiment/docking/a3/redock_seed42.sdf",
+        "experiment/docking/c3/full/poses/C3B0014.sdf",
+        "experiment/generation/d2/full/docking.csv",
+        "experiment/generation/d2/full/final_candidates.csv",
+        "experiment/generation/d2/full/normalized.csv",
+        "experiment/generation/d2/full/novelty.json",
+        "experiment/generation/d2/full/predictions.csv",
+        "experiment/generation/d2/full/selection.csv"
+      ],
+      "evidence": [
+        "experiment/e3_3/source_checks.json"
+      ]
+    },
+    {
+      "name": "e1_funnel_metrics",
+      "status": "pass",
+      "observed": "20 frozen aggregate values agree",
+      "evidence": [
+        "experiment/e1/key_results.csv"
+      ]
+    },
+    {
+      "name": "source_crosschecks",
+      "status": "pass",
+      "observed": {
+        "c1_counts": {
+          "source_rows": 2897819,
+          "valid_rows": 2776799,
+          "invalid_rows": 121020,
+          "eligible_rows": 2404274,
+          "eligible_unique": 2404139,
+          "duplicate_eligible_rows": 135,
+          "scored_unique": 2404139,
+          "shortlist_rows": 30000
+        },
+        "top_ties": 191371,
+        "shortlist_scaffolds": 18486,
+        "parpi_adjusted": 375,
+        "parpi_ap": 0.9308584251503087,
+        "rf_rmse": 1.0058172390094566,
+        "chemprop_rmse": 1.3038422862111796,
+        "esol_rmse": 0.706828683740563,
+        "redock_range": [
+          1.013480768040272,
+          1.0262886498507617
+        ],
+        "c3_counts": {
+          "B": 1000,
+          "C": 1000,
+          "total": 2000,
+          "batch_1": 1000,
+          "batch_2": 1000
+        },
+        "c3_success": 1159,
+        "c3_failed": 841,
+        "d1_scaffolds": 6,
+        "d1_max_tanimoto": 0.25
+      },
+      "evidence": [
+        "experiment/c1/validation.json",
+        "experiment/b1_1/validation.json",
+        "experiment/docking/a3/validation.json",
+        "experiment/c3/selection_manifest.json",
+        "experiment/c3_1/validation.json",
+        "experiment/d1/validation.json"
+      ]
+    },
+    {
+      "name": "candidate_identity",
+      "status": "pass",
+      "observed": {
+        "d1": [
+          "C3B0014",
+          "C3B0019",
+          "C3B0751",
+          "C3C0238",
+          "C3C0251",
+          "C3C0277"
+        ],
+        "d2": {
+          "D20001": "C3B0751",
+          "D20002": "C3B0751",
+          "D20003": "C3B0751",
+          "D20007": "C3B0014",
+          "D20024": "C3C0251"
+        }
+      },
+      "evidence": [
+        "experiment/e1/candidate_summary.csv"
+      ]
+    },
+    {
+      "name": "d2_direction_and_smiles",
+      "status": "pass",
+      "observed": {
+        "match": true,
+        "directions": {
+          "rf": 5,
+          "esol": 4,
+          "affinity_worse": 5,
+          "cnnscore": 4,
+          "cnnaffinity": 1
+        },
+        "d20024_affinity_candidate_minus_seed": 0.828850000000001
+      },
+      "evidence": [
+        "experiment/e1/candidate_summary.csv",
+        "experiment/d2_1/candidate_comparison.csv"
+      ]
+    },
+    {
+      "name": "e3_1_figures",
+      "status": "pass",
+      "observed": {
+        "required_figures": [
+          {
+            "id": "E1-F5",
+            "file": "experiment/figures/d1/06_final_structures.png",
+            "required": true,
+            "pixels": [
+              990,
+              480
+            ],
+            "sha256": "f6e9d4d2954cd75f9dfccf0b6550540d6366f51c0b30076214239218945c85d7",
+            "integrity": "pass",
+            "dimensions_pass": true
+          },
+          {
+            "id": "E1-F6",
+            "file": "experiment/figures/e1/d2_final_five_structures.png",
+            "required": true,
+            "pixels": [
+              1500,
+              680
+            ],
+            "sha256": "45a9cc1c482769628b579086c8ca9307f12e615661cdc8376316a8e925ca33fa",
+            "integrity": "pass",
+            "dimensions_pass": true
+          }
+        ],
+        "selected_figure_integrity": [
+          {
+            "id": "E31-F1",
+            "file": "experiment/figures/e3_1/b1_pic50_model_comparison.png",
+            "required": false,
+            "pixels": [
+              2250,
+              1020
+            ],
+            "sha256": "a64151c9a88f35d1c49a86271df259807d9f4f9ed03e2ba24135727f88466a4c",
+            "integrity": "pass",
+            "dimensions_pass": true
+          },
+          {
+            "id": "E31-F3",
+            "file": "experiment/figures/e3_1/d2_seed_changes.png",
+            "required": false,
+            "pixels": [
+              2160,
+              2040
+            ],
+            "sha256": "8c55da8c318397e17a1f18d42cbfa8156316a76e384d79888c0112837ed161cc",
+            "integrity": "pass",
+            "dimensions_pass": true
+          }
+        ],
+        "recommended_not_selected": [],
+        "table_evidence": [
+          {
+            "id": "E31-T1",
+            "status": "recommended",
+            "source_data": [
+              "experiment/b1/curation_metrics.json",
+              "experiment/b1_1/validation.json"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E31-T2",
+            "status": "recommended",
+            "source_data": [
+              "experiment/e1/key_results.csv",
+              "experiment/c1/validation.json"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E31-T4",
+            "status": "recommended",
+            "source_data": [
+              "experiment/c3_1/phase_c3_1_summary.md",
+              "experiment/c3_1/original_stereo_lineage_summary.json"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E31-T5",
+            "status": "recommended",
+            "source_data": [
+              "configs/d1_selection.json",
+              "experiment/d1/final_candidates.csv",
+              "experiment/d1/rank_sensitivity.csv"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E31-T6",
+            "status": "recommended",
+            "source_data": [
+              "experiment/e1/candidate_summary.csv",
+              "experiment/d2_1/candidate_comparison.csv"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E31-F2",
+            "status": "optional_table_preferred",
+            "source_data": [
+              "experiment/c2_1/selection_comparison.json"
+            ],
+            "missing_sources": [],
+            "valid": true
+          },
+          {
+            "id": "E1-F3/F4",
+            "status": "replace_with_compact_table",
+            "source_data": [],
+            "missing_sources": [],
+            "valid": true
+          }
+        ],
+        "warnings": [],
+        "failures": [],
+        "legacy_manifest_ignored": true
+      },
+      "evidence": [
+        "experiment/e3_1/figure_table_manifest.json"
+      ]
+    },
+    {
+      "name": "e3_1_figure_provenance",
+      "status": "pass",
+      "observed": {
+        "n": 3,
+        "hashes_match": true
+      },
+      "evidence": [
+        "experiment/e3_1/asset_provenance.json"
+      ]
+    },
+    {
+      "name": "e3_1_source_crosschecks",
+      "status": "pass",
+      "observed": {
+        "b1": {
+          "raw_activities": 2872,
+          "filters": {
+            "eligible_activity": 605,
+            "invalid_value_or_structure": 8,
+            "ambiguous_protein_assay": 1413,
+            "non_single_protein_format": 778,
+            "potential_duplicate": 62,
+            "data_validity_flag": 6
+          },
+          "eligible_activities": 605,
+          "unique_parent_before_conflict": 571,
+          "conflicted_parents_excluded": 1,
+          "curated_unique_compounds": 570,
+          "unique_scaffold_groups": 250,
+          "split_counts": {
+            "train": 476,
+            "test": 47,
+            "val": 47
+          },
+          "split_active_ge6": {
+            "test": 20,
+            "train": 375,
+            "val": 38
+          },
+          "scaffold_leakage": false,
+          "active_ge6": 433,
+          "inactive_lt6": 137,
+          "label_note": "pIC50>=6 on IC50 only; upstream PARPi labels may use other endpoints"
+        },
+        "strategy_method": {
+          "A": "RF .75 + ESOL .15 + HIA .10",
+          "B": "RF .60 + ESOL .12 + HIA .08 + mean(1 - full_30000_raw_toxicity_percentile) .20",
+          "C": "All AMES/hERG/DILI raw probabilities below threshold; A ranking among eligible; no forced fill",
+          "percentile_reference": "all 30000 C-1 shortlist compounds",
+          "diversity": "80% priority + 20% new scaffold, maximum two per scaffold across primary and reserve"
+        },
+        "dock_seconds": [
+          45.312999999994645,
+          29.578999999997905
+        ]
+      },
+      "evidence": [
+        "experiment/b1/curation_metrics.json",
+        "experiment/c2_1/selection_comparison.json",
+        "experiment/benchmark/b2/dock_A/summary.json",
+        "experiment/benchmark/b2/dock_B/summary.json"
+      ]
+    },
+    {
+      "name": "e3_1_lipinski_failures_weights",
+      "status": "pass",
+      "observed": {
+        "lipinski": "MW<=500, HBD<=5, HBA<=10, logP<=5, violations<=1",
+        "reasons": {
+          "ETKDG_embed_failed": 73,
+          "SDF_structure_mismatch": 60,
+          "unassigned_double_bond_stereo": 69,
+          "unassigned_tetrahedral_stereo": 636,
+          "output_validation_invalid_pose_sdf": 3
+        },
+        "weights": {
+          "base": {
+            "top1_CNNaffinity": 0.2,
+            "top1_affinity_kcal_mol": 0.1,
+            "top1_CNNscore": 0.05,
+            "rf_pic50": 0.3,
+            "esol_mlp_log_mol_l": 0.1,
+            "admet_HIA_Hou": 0.05,
+            "toxicity_favorable": 0.2
+          },
+          "activity": {
+            "top1_CNNaffinity": 0.22857142857142856,
+            "top1_affinity_kcal_mol": 0.11428571428571428,
+            "top1_CNNscore": 0.05714285714285714,
+            "rf_pic50": 0.4,
+            "esol_mlp_log_mol_l": 0.075,
+            "admet_HIA_Hou": 0.025,
+            "toxicity_favorable": 0.1
+          },
+          "toxicity": {
+            "top1_CNNaffinity": 0.17142857142857143,
+            "top1_affinity_kcal_mol": 0.08571428571428572,
+            "top1_CNNscore": 0.04285714285714286,
+            "rf_pic50": 0.25,
+            "esol_mlp_log_mol_l": 0.1,
+            "admet_HIA_Hou": 0.05,
+            "toxicity_favorable": 0.3
+          }
+        }
+      },
+      "evidence": [
+        "configs/c1_screening.json",
+        "configs/d1_selection.json",
+        "experiment/c3_1/failure_reasons.csv"
+      ]
+    },
+    {
+      "name": "optional_d2_original",
+      "status": "partial",
+      "observed": "Git-ignored full run absent; use E-1 derived tables and record limitation",
+      "evidence": [
+        "experiment/e1/validation.json",
+        "experiment/e1/key_results.csv"
+      ]
+    },
+    {
+      "name": "model_inventory",
+      "status": "pass",
+      "observed": {
+        "n": 7,
+        "models": [
+          "ADMET-AI",
+          "Chemprop D-MPNN",
+          "ESOL descriptor MLP",
+          "GNINA CNN",
+          "Morgan RF",
+          "PARPi-Predict",
+          "REINVENT4 Mol2Mol"
+        ]
+      },
+      "evidence": [
+        "experiment/e1/model_inventory.csv"
+      ]
+    },
+    {
+      "name": "admet_provenance_correction",
+      "status": "partial",
+      "observed": "E-1 inventory points to a2_1; authoritative output_semantics is experiment/a2/model_manifest.json/models.admet_ai",
+      "evidence": [
+        "experiment/e1/model_inventory.csv",
+        "experiment/a2/model_manifest.json",
+        "skill/references/evidence_map.md"
+      ]
+    },
+    {
+      "name": "docx_and_render",
+      "status": "not_tested",
+      "observed": "Report generation and rendering intentionally deferred",
+      "evidence": [
+        "skill/SKILL.md"
+      ]
+    }
+  ]
+}

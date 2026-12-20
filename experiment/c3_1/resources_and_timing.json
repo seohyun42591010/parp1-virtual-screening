@@ -1,0 +1,31 @@
+{
+  "samples": 1059,
+  "commit_fraction_min": 0.48162909940725485,
+  "commit_fraction_max": 0.5552970456296378,
+  "ram_used_gb_peak": 15.179186176,
+  "gpu_used_mib_peak_global": 1758,
+  "disk_free_gb_min": 198.392291328,
+  "two_owned_containers_observed": true,
+  "sampling_sessions": [
+    {
+      "first_utc": 1797677991.7719762,
+      "last_utc": 1797683412.339958,
+      "sample_span_s": 5420.567981719971
+    }
+  ],
+  "event_span_by_wave": {
+    "1": {
+      "first_utc": 1797677991.7379901,
+      "last_utc": 1797680554.4996212,
+      "event_span_s": 2562.761631011963
+    },
+    "2": {
+      "first_utc": 1797680558.5306747,
+      "last_utc": 1797683414.1774108,
+      "event_span_s": 2855.6467361450195
+    }
+  },
+  "total_active_sample_span_s": 5420.567981719971,
+  "successful_per_active_sample_hour": 769.7348348126571,
+  "time_note": "5-second resource samples and journal spans omit preflight/finalization; session gaps excluded. Exact total wall time not stored."
+}

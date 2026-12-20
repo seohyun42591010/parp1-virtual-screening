@@ -1,0 +1,6 @@
+{
+  "c2_full_inference": false,
+  "evidence": "scripts/c2_pipeline.py scores RF, ESOL, ADMET only; no Chemprop columns or Chemprop part files in C-2 full output",
+  "prior_b1_1_inference": "checkpoint and test/smoke predictions exist from B-1.1",
+  "decision": "comparison-only; no C-2 full-cohort Chemprop inference"
+}

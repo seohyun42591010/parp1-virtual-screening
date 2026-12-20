@@ -1,0 +1,17 @@
+{
+  "7KK4.pdb": {
+    "url": "https://files.rcsb.org/download/7KK4.pdb",
+    "bytes": 498798,
+    "sha256": "0b070495586f6210cf6ca766efaef8a6511864493505c570a7d09ede87a40c46"
+  },
+  "7KK4.cif": {
+    "url": "https://files.rcsb.org/download/7KK4.cif",
+    "bytes": 624684,
+    "sha256": "1860f741777be61010317093c060a459b949233924162a12226e8c0fb4eb37cd"
+  },
+  "09L_ideal.sdf": {
+    "url": "https://files.rcsb.org/ligands/download/09L_ideal.sdf",
+    "bytes": 3894,
+    "sha256": "bfefcecea9f3e8ba21ac690c8b5683b4ffb9b419e4d6d8630351975364742fc6"
+  }
+}

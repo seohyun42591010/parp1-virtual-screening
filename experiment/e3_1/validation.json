@@ -1,0 +1,26 @@
+{
+  "phase": "E-3.1",
+  "scope": "Skill, evidence and figure package only; original DOCX/PDF and experiments preserved",
+  "status": "ready_for_solar_rebuild_with_documented_partials",
+  "checks": [
+    {"name":"first_report_review","status":"pass","observed":"20 PDF pages visually reviewed via contact sheet; pages 3, 10, 15 have large blank regions; tables split across 8-9, 11-12, 13-14; long SMILES table unreadable","evidence":["report/final_report.docx","report/final_report_preview.pdf","experiment/e3_1/report_contact_sheet.png","experiment/e3_1/review_findings.md"]},
+    {"name":"b1_curation_and_split","status":"pass","observed":"2872 raw activity rows; 605 eligible; 571 parent before conflict; 570 curated compounds/250 scaffold groups; train/val/test 476/47/47 compounds; no scaffold overlap","evidence":["scripts/fetch_parp1_b1.py","scripts/curate_parp1_b1.py","experiment/b1/curation_metrics.json"]},
+    {"name":"b1_model_comparison","status":"pass","observed":"same pIC50 task val/test RMSE: mean 1.156/1.575, RF 0.640/1.006, Chemprop 0.910/1.304; ESOL separate test n=67 RMSE 0.707 log mol/L","evidence":["experiment/b1_1/validation.json","experiment/figures/e3_1/b1_pic50_model_comparison.png"]},
+    {"name":"lipinski_and_c1","status":"pass","observed":"MW<=500 Da, HBD<=5, HBA<=10, LogP<=5, <=1 violation; 2897819 raw rows, 2776799 normalized rows, 2404139 eligible unique parents, 30000 shortlist","evidence":["configs/c1_screening.json","experiment/c1/validation.json"]},
+    {"name":"strategies_and_docking","status":"pass","observed":"A .75/.15/.10 vs B .60/.12/.08/.20; C-3 B/C successes 647/512; 841 failures=838 pre-GNINA RDKit prep/validation +3 post-GNINA pose SDF validation; process errors 0","evidence":["scripts/analyze_c2_1.py","experiment/c2_1/selection_comparison.json","experiment/c3_1/failure_reasons.csv","experiment/c3_1/phase_c3_1_summary.md"]},
+    {"name":"b2_benchmark","status":"pass","observed":"single GPU shared: 8 ligands, 1 worker x 8 threads 45.313 s vs 2 workers x 8 threads 29.579 s; 8/8 success both","evidence":["experiment/benchmark/b2/dock_A/summary.json","experiment/benchmark/b2/dock_B/summary.json"]},
+    {"name":"d1_d2_scoring_and_identity","status":"pass","observed":"D-1 1159-person cohort percentile weights from config, 6 verified candidates; D-2 5 verified IDs/seed/SMILES, all five Affinity candidate-minus-seed positive (worse), D20024 +0.82885 kcal/mol","evidence":["configs/d1_selection.json","experiment/d1/final_candidates.csv","experiment/d2_1/candidate_comparison.csv","experiment/e1/candidate_summary.csv","experiment/e3_1/input_verification.json"]},
+    {"name":"figures","status":"pass","observed":"three new 300 dpi figures built from saved aggregate JSON/CSV and visually inspected; E-1 original figures preserved; input/output SHA256 match","evidence":["scripts/build_e3_1_assets.py","experiment/e3_1/figure_table_manifest.json","experiment/e3_1/asset_provenance.json","experiment/figures/e3_1/b1_pic50_model_comparison.png","experiment/figures/e3_1/selection_strategy_counts.png","experiment/figures/e3_1/d2_seed_changes.png"]},
+    {"name":"reference_recheck","status":"pass","observed":"SOLO1 PFS, PARPi-Predict, 7KK4, Chemprop, REINVENT4, Lipinski and ChEMBL bibliographic details checked against primary pages; school cover rules and source redistribution remain unverified","evidence":["experiment/e3_1/reference_recheck.md","experiment/e2_1/verified_references.md"]},
+    {"name":"local_input_verifier","status":"partial","observed":"all required/source/candidate/figure checks pass; ADMET provenance correction remains flagged partial; new DOCX not tested in this phase","evidence":["experiment/e3_1/input_verification.json"]},
+    {"name":"isolated_submission_dry_run","status":"pass","observed":"80 non-ignored compact files, 1039062 bytes, no missing or ignored files; verifier runs from temporary root without original absolute path, full D-2 data or weights; optional D-2 raw check partial as expected","evidence":["experiment/e3_1/submission_dry_run.json"]},
+    {"name":"new_report_and_solar","status":"not_tested","observed":"No new DOCX/PDF and no Solar execution in E-3.1; final layout and page count require next-stage render/visual review","evidence":["experiment/e3_1/solar_rebuild_instructions.md"]},
+    {"name":"new_experiments","status":"pass","observed":"No model install/training, docking or molecule generation; only saved output read and aggregate figure rendering"}
+  ],
+  "remaining_partials": [
+    "Git-ignored full D-2 run excluded from isolated folder; E-1 checked derived counts and candidate structures are staged",
+    "E-1 model inventory ADMET provenance path corrected by experiment/a2/model_manifest.json; original E-1 file preserved",
+    "External source ZIP/checkpoint/prior redistribution rights and school cover format not verified; excluded from compact submission",
+    "New DOCX visual quality cannot be claimed until next Solar run and full-page render review"
+  ]
+}

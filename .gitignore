@@ -1,0 +1,49 @@
+﻿# Python environments and caches
+.venv*/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Large source data and model weights
+data/raw/*
+!data/raw/.gitkeep
+models/**
+!models/.gitkeep
+*.prior
+experiment/generation/d2/pilot/*_raw.csv
+experiment/generation/d2/full/
+experiment/generation/d2/*/docking/
+experiment/generation/d2/*/*_admet_raw.csv
+experiment/generation/d2/*/*_parpi_raw.csv
+
+# Temporary outputs and secrets
+*.tmp
+*.log
+!experiment/environment/a2/logs/
+!experiment/environment/a2/logs/*.log
+.env
+*.pem
+*.key
+
+
+!experiment/docking/a3/logs/
+!experiment/docking/a3/logs/*.log
+
+# B-1 external bulk data and regenerable API snapshot
+chembl_37_id_smiles/
+experiment/activity/b1/api_cache/
+experiment/activity/b1/parp1_activity_raw.jsonl
+experiment/activity/b1/eligible_activities.jsonl
+experiment/activity/b1/library_parts/
+experiment/b1/library_fixture_parts*/
+
+# C-1 bulk and regenerable pilot data (reports and code remain trackable)
+experiment/activity/c1/full/
+experiment/activity/c1/pilot_*/
+experiment/activity/c1/fixture_run/
+experiment/activity/c1/fixture.tsv
+experiment/activity/c1/pilot_compare_official.csv
+experiment/activity/c1/full_runner.lock
+experiment/environment/c1/*.bak

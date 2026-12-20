@@ -1,0 +1,23 @@
+{
+  "image": "gnina/gnina:v1.3.3",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "receptor": "data/reference/7kk4/receptor_chain_A.pdb",
+  "input_ligand": "data/reference/7kk4/olaparib_input_seed42.sdf",
+  "autobox_ligand": "data/reference/7kk4/olaparib_crystal_A.sdf",
+  "settings": {
+    "exhaustiveness": 8,
+    "num_modes": 9,
+    "cnn_scoring": "rescore",
+    "cnn_model": "default ensemble (not explicitly named in output)",
+    "pose_sort_order": "CNNscore (CLI default)",
+    "seeds": [
+      42,
+      43,
+      44
+    ]
+  },
+  "autobox_add": 4,
+  "cpu": 8,
+  "memory": "12g",
+  "device": 0
+}

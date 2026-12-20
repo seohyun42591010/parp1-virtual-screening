@@ -1,0 +1,29 @@
+{
+  "priority": "E-3.1 supersedes E-1 figure selections; choose only assets readable at actual DOCX insertion size",
+  "hashes_and_transformations": "experiment/e3_1/asset_provenance.json",
+  "selected_figures": [
+    {"id":"E31-F1","file":"experiment/figures/e3_1/b1_pic50_model_comparison.png"},
+    {"id":"E31-F3","file":"experiment/figures/e3_1/d2_seed_changes.png"},
+    {"id":"E1-F5","file":"experiment/figures/d1/06_final_structures.png"},
+    {"id":"E1-F6","file":"experiment/figures/e1/d2_final_five_structures.png"}
+  ],
+  "figures": [
+    {"id":"E31-F1","status":"recommended","file":"experiment/figures/e3_1/b1_pic50_model_comparison.png","source_data":["experiment/b1_1/validation.json"],"code":"scripts/build_e3_1_assets.py","units":"RMSE in pIC50, 47 compounds per validation/test split","interpretation":"Same PARP1 regression task; lower is better; do not compare with ESOL RMSE"},
+    {"id":"E31-F2","status":"optional_table_preferred","file":"experiment/figures/e3_1/selection_strategy_counts.png","source_data":["experiment/c2_1/selection_comparison.json"],"code":"scripts/build_e3_1_assets.py","units":"counts of selected compounds and predicted risk flags","interpretation":"If used, legend must distinguish flagged from unflagged compounds and label total selected n; actual C-3 cohort is B1000+C1000, not the full plotted lists. Compact table is preferred when space is limited"},
+    {"id":"E31-F3","status":"recommended","file":"experiment/figures/e3_1/d2_seed_changes.png","source_data":["experiment/d2_1/candidate_comparison.csv"],"code":"scripts/build_e3_1_assets.py","units":"candidate minus starting molecule; pIC50, log mol/L, kcal/mol","interpretation":"RF/ESOL positive improves, Affinity positive worsens; predicted values only"},
+    {"id":"E1-F1","status":"optional","file":"experiment/figures/a3/rmsd_by_seed.png","source_data":["experiment/docking/a3/validation.json"],"interpretation":"Single 7KK4/09L redock, not general docking accuracy"},
+    {"id":"E1-F5","status":"required","file":"experiment/figures/d1/06_final_structures.png","source_data":["experiment/d1/final_candidates.csv"],"interpretation":"Mandatory D-1 six-molecule 2D structures; verify candidate ID to SMILES mapping and ensure every structure and ID is sharp/readable at actual A4 insertion size"},
+    {"id":"E1-F6","status":"required","file":"experiment/figures/e1/d2_final_five_structures.png","source_data":["experiment/d2_1/candidate_comparison.csv"],"interpretation":"Mandatory D-2 five final generated molecules, not starting molecules; verify candidate ID/seed mapping and ensure every structure and ID is sharp/readable at actual A4 insertion size"},
+    {"id":"E1-F2","status":"defer","file":"experiment/figures/b1/official_test_roc_pr.png","reason":"Official 378-row test plot cannot illustrate adjusted 375-row metrics"},
+    {"id":"E1-F3/F4","status":"replace_with_compact_table","files":["experiment/figures/c2_1/03_strategy_review_rate.png","experiment/figures/c3_1/02_failure_reasons.png"],"reason":"Small strategy/failure tables convey denominators and stages more clearly than large redundant charts"}
+  ],
+  "tables": [
+    {"id":"E31-T1","status":"recommended","source_data":["experiment/b1/curation_metrics.json","experiment/b1_1/validation.json"],"columns":"dataset; split n; model; validation RMSE; test RMSE; task/unit","layout":"Separate PARPi classification and ESOL from same-task pIC50 comparison. Prefer E31-F1 for the same-task RMSE comparison and do not repeat identical values in T1"},
+    {"id":"E31-T2","status":"recommended","source_data":["experiment/e1/key_results.csv","experiment/c1/validation.json"],"columns":"stage; input denominator; output denominator; decision","layout":"Compact nonproportional workflow; distinguish raw rows, normalized rows, unique parents, docked compounds"},
+    {"id":"E31-T3","status":"optional","source_data":["experiment/c2_1/selection_comparison.json","experiment/c3_1/phase_c3_1_summary.md"],"columns":"strategy/group; n; predicted risk flags; docking success; limitation","layout":"Do not imply C-2.1 full-list counts are C-3 cohort counts"},
+    {"id":"E31-T4","status":"recommended","source_data":["experiment/c3_1/phase_c3_1_summary.md","experiment/c3_1/original_stereo_lineage_summary.json"],"columns":"failure stage; reason; count","layout":"838 pre-GNINA + 3 post-GNINA; process errors 0; use instead of redundant failure bar chart"},
+    {"id":"E31-T5","status":"recommended","source_data":["configs/d1_selection.json","experiment/d1/final_candidates.csv","experiment/d1/rank_sensitivity.csv"],"columns":"scenario weights in one small table; six candidates ID/group/rank/key score/selection reason in separate compact table","layout":"No long SMILES columns; no whole-table keep-together"},
+    {"id":"E31-T6","status":"recommended","source_data":["experiment/e1/candidate_summary.csv","experiment/d2_1/candidate_comparison.csv"],"columns":"five IDs; starting molecule ID; key absolute predicted values or verified rule; candidate-minus-seed deltas; caveat","layout":"Remove seed/candidate SMILES, preserve full structures in source CSV and F6; keep IDs and signed numbers unbroken. Avoid repeating every delta already shown in E31-F3"}
+  ],
+  "unmade": [{"asset":"3D receptor/pose overlay","reason":"Existing pose files require separate careful coordinate and atom-mapping validation; stored A-3 RMSD and D-1 pose images suffice; no new docking or approximate stock rendering"}]
+}

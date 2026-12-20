@@ -1,0 +1,9 @@
+{
+  "experiment/c2_1/selection_comparison.json": "d6acc62f53e851db96a5742ef7d6e461a25a5294ce456320d1645e6b51d6f6ac",
+  "experiment/c3_1/failure_reasons.csv": "e37852a10b97ffa10f2e7b36980662b98d24de2c6f3d50458fd25bc111365f52",
+  "configs/d1_selection.json": "3c54d78fbafdde0c41d0b5beac9286a72c907d7e9d8d99c77736f1dfa6571bc5",
+  "experiment/d1/final_candidates.csv": "c945be360899900072eb1c736efac7f2522ed2803cb98c4fffc66df51c5d4ec4",
+  "experiment/e1/key_results.csv": "387d5d2c3c8387f58d7692827047fdcc8873c896dec81edf412b30cf26eb13c1",
+  "experiment/d2_1/candidate_comparison.csv": "c7c1d494e17a60d1d60f8c246a17fc1802eced25d39ac73190907d9a9734bbb6",
+  "experiment/e3_3/source_checks.json": "568784e83ebf7dc6a46a45024d2fb63815cba0207a3767f7c4923b11a80a60cb"
+}

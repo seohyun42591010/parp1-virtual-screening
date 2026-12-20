@@ -1,0 +1,47 @@
+{
+  "status": "success",
+  "seeds_success_top1_le_2A": 3,
+  "top1_median_A": 1.0246050804761317,
+  "top1_range_A": [
+    1.013480768040272,
+    1.0262886498507617
+  ],
+  "rmsd_method": "RDKit CalcRMS, direct coordinate frame without alignment, symmetry mappings",
+  "self_rmsd_A": 0.0,
+  "translated_5A_rmsd_A": 5.0,
+  "runs": [
+    {
+      "seed": 42,
+      "top1_rmsd_A": 1.0262886498507617,
+      "best_rmsd_A": 1.0262886498507617,
+      "top1_affinity_kcal_mol": -13.43104,
+      "top1_CNNscore": 0.9454493523,
+      "top1_CNNaffinity": 7.7073197365,
+      "elapsed_seconds": 8.0452611,
+      "poses": 9,
+      "exit_code": 0
+    },
+    {
+      "seed": 43,
+      "top1_rmsd_A": 1.0246050804761317,
+      "best_rmsd_A": 1.0246050804761317,
+      "top1_affinity_kcal_mol": -13.41353,
+      "top1_CNNscore": 0.9475545287,
+      "top1_CNNaffinity": 7.7115039825,
+      "elapsed_seconds": 5.8267293,
+      "poses": 9,
+      "exit_code": 0
+    },
+    {
+      "seed": 44,
+      "top1_rmsd_A": 1.013480768040272,
+      "best_rmsd_A": 1.013480768040272,
+      "top1_affinity_kcal_mol": -13.44026,
+      "top1_CNNscore": 0.948167026,
+      "top1_CNNaffinity": 7.7335357666,
+      "elapsed_seconds": 5.7872514,
+      "poses": 9,
+      "exit_code": 0
+    }
+  ]
+}

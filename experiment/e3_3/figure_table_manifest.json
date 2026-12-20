@@ -1,0 +1,540 @@
+{
+  "figures": {
+    "D1": {
+      "section": "lead",
+      "file": "experiment/e3_3/D1.png",
+      "sources": [
+        "experiment/e1/candidate_summary.csv",
+        "experiment/d1/final_candidates.csv"
+      ],
+      "role": "최종 후보 2D 구조와 ID",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2160,
+        950
+      ],
+      "sha256": "36de0538d992d62968fdd5a05056bbdf556a65921bb6aa11a8401535b3eb0c5d",
+      "ids": [
+        "C3B0014",
+        "C3B0019",
+        "C3B0751",
+        "C3C0238",
+        "C3C0251",
+        "C3C0277"
+      ]
+    },
+    "D2": {
+      "section": "expand",
+      "file": "experiment/e3_3/D2.png",
+      "sources": [
+        "experiment/e1/candidate_summary.csv",
+        "experiment/d2_1/candidate_comparison.csv"
+      ],
+      "role": "최종 후보 2D 구조와 ID",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2160,
+        950
+      ],
+      "sha256": "bb79fa1eef88ce2938ca7c07c4494bc38bd722e9dff1e8519668630ae80af3f3",
+      "ids": [
+        "D20001",
+        "D20002",
+        "D20003",
+        "D20007",
+        "D20024"
+      ]
+    },
+    "RMSE": {
+      "section": "models",
+      "file": "experiment/figures/e3_1/b1_pic50_model_comparison.png",
+      "sources": [
+        "experiment/b1_1/validation.json"
+      ],
+      "role": "동일 pIC50 과제 검증·시험 RMSE",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2250,
+        1020
+      ],
+      "sha256": "a64151c9a88f35d1c49a86271df259807d9f4f9ed03e2ba24135727f88466a4c"
+    },
+    "delta": {
+      "section": "expand",
+      "file": "experiment/figures/e3_1/d2_seed_changes.png",
+      "sources": [
+        "experiment/d2_1/candidate_comparison.csv"
+      ],
+      "role": "후보−출발 분자의 RF, ESOL, Affinity 세 패널",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2160,
+        2040
+      ],
+      "sha256": "8c55da8c318397e17a1f18d42cbfa8156316a76e384d79888c0112837ed161cc"
+    },
+    "flow": {
+      "section": "screen",
+      "file": "experiment/e3_3/flow.png",
+      "sources": [
+        "experiment/e1/key_results.csv",
+        "experiment/c1/validation.json"
+      ],
+      "role": "두 선별 경로와 분모",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2000,
+        830
+      ],
+      "sha256": "1dc634b0b566759411b92e8ec1682fe16e07a5d8266b5ac745824637f237969c"
+    },
+    "pose": {
+      "section": "dock",
+      "file": "experiment/e3_3/pose.png",
+      "sources": [
+        "experiment/docking/a3/redock_summary.csv",
+        "experiment/d1/pose_contact_review.json"
+      ],
+      "role": "7KK4 결정 09L 점선 대비 seed 42 및 C3B0014 top1 실선. 원좌표 xy 투영",
+      "required": true,
+      "width_mm": 160,
+      "pixels": [
+        2160,
+        855
+      ],
+      "sha256": "b9fb91939c0f9de5ed83f7f630a6618f5c6ca6127c6fdd4dcb973f3f6d6bc3bc"
+    }
+  },
+  "tables": {
+    "strategy": {
+      "section": "screen",
+      "topic": "전략별 선별과 예측 위험",
+      "columns": [
+        "전략",
+        "전체",
+        "플래그",
+        "비율",
+        "RF중앙값",
+        "골격"
+      ],
+      "mm": [
+        23,
+        23,
+        26,
+        28,
+        33,
+        27
+      ],
+      "rows": [
+        [
+          "A",
+          "2000",
+          "1963",
+          "98.15%",
+          "7.033",
+          "1768"
+        ],
+        [
+          "B",
+          "2000",
+          "1877",
+          "93.85%",
+          "7.007",
+          "1777"
+        ],
+        [
+          "C<0.5",
+          "1582",
+          "0",
+          "0.00%",
+          "6.642",
+          "1309"
+        ]
+      ],
+      "sources": [
+        "experiment/c2_1/selection_comparison.json"
+      ]
+    },
+    "failures": {
+      "section": "dock",
+      "topic": "미완료 841건의 단계와 원인",
+      "columns": [
+        "단계",
+        "원인",
+        "건수",
+        "비율"
+      ],
+      "mm": [
+        42,
+        67,
+        22,
+        29
+      ],
+      "rows": [
+        [
+          "준비",
+          "사면체 미지정",
+          "636",
+          "75.62%"
+        ],
+        [
+          "준비",
+          "이중결합 미지정",
+          "69",
+          "8.20%"
+        ],
+        [
+          "준비",
+          "SDF 불일치",
+          "60",
+          "7.13%"
+        ],
+        [
+          "준비",
+          "ETKDG 실패",
+          "73",
+          "8.68%"
+        ],
+        [
+          "출력 검증",
+          "자세 SDF 검증",
+          "3",
+          "0.36%"
+        ]
+      ],
+      "sources": [
+        "experiment/c3_1/failure_reasons.csv"
+      ]
+    },
+    "weights": {
+      "section": "lead",
+      "topic": "가중치(%)",
+      "columns": [
+        "항목",
+        "기본",
+        "활성중심",
+        "위험강화"
+      ],
+      "mm": [
+        46,
+        36,
+        39,
+        39
+      ],
+      "rows": [
+        [
+          "도킹",
+          "35",
+          "40",
+          "30"
+        ],
+        [
+          "RF",
+          "30",
+          "40",
+          "25"
+        ],
+        [
+          "독성 위험 감소",
+          "20",
+          "10",
+          "30"
+        ],
+        [
+          "ESOL",
+          "10",
+          "7.5",
+          "10"
+        ],
+        [
+          "HIA",
+          "5",
+          "2.5",
+          "5"
+        ]
+      ],
+      "sources": [
+        "configs/d1_selection.json"
+      ]
+    },
+    "leads": {
+      "section": "lead",
+      "topic": "기존 후보 예측값",
+      "columns": [
+        "ID",
+        "순위",
+        "RF",
+        "Affinity",
+        "CNNscore",
+        "CNNaffinity"
+      ],
+      "mm": [
+        30,
+        18,
+        20,
+        28,
+        30,
+        34
+      ],
+      "rows": [
+        [
+          "C3B0014",
+          "1",
+          "7.141",
+          "-9.656",
+          "0.938",
+          "7.446"
+        ],
+        [
+          "C3B0019",
+          "50",
+          "7.054",
+          "-8.876",
+          "0.659",
+          "6.623"
+        ],
+        [
+          "C3B0751",
+          "76",
+          "6.893",
+          "-10.012",
+          "0.803",
+          "7.317"
+        ],
+        [
+          "C3C0238",
+          "130",
+          "6.765",
+          "-11.157",
+          "0.688",
+          "7.459"
+        ],
+        [
+          "C3C0251",
+          "156",
+          "6.741",
+          "-12.100",
+          "0.848",
+          "7.069"
+        ],
+        [
+          "C3C0277",
+          "224",
+          "6.750",
+          "-12.546",
+          "0.920",
+          "6.628"
+        ]
+      ],
+      "sources": [
+        "experiment/d1/final_candidates.csv"
+      ]
+    },
+    "risk": {
+      "section": "lead",
+      "topic": "후보의 용해도와 원시 ADMET 예측",
+      "columns": [
+        "ID",
+        "logS",
+        "HIA",
+        "AMES",
+        "hERG",
+        "DILI"
+      ],
+      "mm": [
+        32,
+        28,
+        25,
+        25,
+        25,
+        25
+      ],
+      "rows": [
+        [
+          "C3B0014",
+          "-3.549",
+          "0.972",
+          "0.077",
+          "0.312",
+          "0.067"
+        ],
+        [
+          "C3B0019",
+          "-3.356",
+          "0.972",
+          "0.022",
+          "0.280",
+          "0.016"
+        ],
+        [
+          "C3B0751",
+          "-3.928",
+          "0.890",
+          "0.113",
+          "0.314",
+          "0.048"
+        ],
+        [
+          "C3C0238",
+          "-3.327",
+          "0.509",
+          "0.291",
+          "0.389",
+          "0.068"
+        ],
+        [
+          "C3C0251",
+          "-3.476",
+          "0.989",
+          "0.272",
+          "0.313",
+          "0.073"
+        ],
+        [
+          "C3C0277",
+          "-2.721",
+          "0.538",
+          "0.264",
+          "0.171",
+          "0.110"
+        ]
+      ],
+      "sources": [
+        "experiment/d1/final_candidates.csv"
+      ]
+    },
+    "seeds": {
+      "section": "expand",
+      "topic": "각 1000회 생성과 각 50개 선별",
+      "columns": [
+        "출발ID",
+        "유효",
+        "유효율",
+        "고유",
+        "고유율",
+        "성공",
+        "최종"
+      ],
+      "mm": [
+        31,
+        19,
+        26,
+        19,
+        26,
+        20,
+        19
+      ],
+      "rows": [
+        [
+          "C3B0014",
+          "983",
+          "98.3%",
+          "300",
+          "30.5%",
+          "39",
+          "1"
+        ],
+        [
+          "C3B0751",
+          "988",
+          "98.8%",
+          "356",
+          "36.0%",
+          "35",
+          "3"
+        ],
+        [
+          "C3C0251",
+          "390",
+          "39.0%",
+          "353",
+          "90.5%",
+          "34",
+          "1"
+        ]
+      ],
+      "sources": [
+        "experiment/e1/key_results.csv",
+        "experiment/d2_1/candidate_comparison.csv",
+        "experiment/e3_3/source_checks.json"
+      ]
+    },
+    "generated": {
+      "section": "expand",
+      "topic": "생성 후보의 절대 예측값",
+      "columns": [
+        "ID",
+        "출발ID",
+        "RF",
+        "logS",
+        "Affinity",
+        "CNNs",
+        "CNNa"
+      ],
+      "mm": [
+        25,
+        30,
+        19,
+        21,
+        25,
+        20,
+        20
+      ],
+      "rows": [
+        [
+          "D20001",
+          "C3B0751",
+          "7.230",
+          "-3.086",
+          "-8.757",
+          "0.821",
+          "6.499"
+        ],
+        [
+          "D20002",
+          "C3B0751",
+          "7.211",
+          "-3.218",
+          "-8.434",
+          "0.851",
+          "6.646"
+        ],
+        [
+          "D20003",
+          "C3B0751",
+          "7.197",
+          "-3.238",
+          "-8.155",
+          "0.849",
+          "6.769"
+        ],
+        [
+          "D20007",
+          "C3B0014",
+          "7.248",
+          "-2.979",
+          "-9.356",
+          "0.903",
+          "6.904"
+        ],
+        [
+          "D20024",
+          "C3C0251",
+          "7.110",
+          "-3.824",
+          "-11.271",
+          "0.873",
+          "7.194"
+        ]
+      ],
+      "sources": [
+        "experiment/d2_1/candidate_comparison.csv"
+      ]
+    }
+  }
+}

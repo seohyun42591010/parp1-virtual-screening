@@ -1,0 +1,16 @@
+{
+  "valid_receipt": "pass",
+  "corrupt_bytes_rejected": "pass",
+  "changed_id_rejected": "pass",
+  "missing_part_rejected": "pass",
+  "completed_resume_skips_all_parts": "pass: observed new_parts=0",
+  "model_config_input_identity": "run identity includes code/config/C-1 shortlist/RF/ESOL hashes",
+  "memory_guard": {
+    "commit_fraction": 0.4440848153554323,
+    "commit_gb": 19.053707264,
+    "commit_limit_gb": 42.90555904,
+    "rss_gb": 0.336678912,
+    "private_gb": 1.0691584,
+    "disk_free_gb": 199.52852992
+  }
+}

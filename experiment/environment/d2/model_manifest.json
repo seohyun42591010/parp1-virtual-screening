@@ -1,0 +1,23 @@
+{
+  "reinvent_version": "4.8.24",
+  "reinvent_executable": "C:/Users/DS/anaconda3/envs/reinvent4/Scripts/reinvent.exe",
+  "environment": "existing isolated Conda environment, unchanged",
+  "prior": "mol2mol_medium_similarity.prior",
+  "prior_source": "https://raw.githubusercontent.com/MolecularAI/REINVENT4/b441244/priors/mol2mol_medium_similarity.prior",
+  "prior_source_commit": "b441244",
+  "prior_sha256": "a0f40a2fb4baedaf51ae199bb38a61a8c8d26f03062977eaf06e34079e9f22ca",
+  "prior_bytes": 80198341,
+  "license": "REINVENT4 upstream Apache-2.0; confirm model redistribution separately before publishing",
+  "pip_check_exit": 0,
+  "pip_check": "No broken requirements found.",
+  "runtime": {
+    "python": "3.11.16 | packaged by Anaconda, Inc. | (main, Aug 27 2026, 14:36:16) [MSC v.1942 64 bit (AMD64)]",
+    "torch": "2.12.0+cpu",
+    "cuda_available": false,
+    "rdkit": "2026.09.1"
+  },
+  "cuda_host": "NVIDIA GeForce RTX 4060 8 GB; existing REINVENT env CPU torch",
+  "official_readme": "https://github.com/MolecularAI/REINVENT4",
+  "official_sampling_doc": "https://github.com/MolecularAI/REINVENT4/blob/main/contrib/reinvent-doc/tutorials/sampling.md",
+  "zenodo_latest_note": "Official latest Zenodo record 20701824 lacks medium-similarity Mol2Mol; official Git history prior used"
+}

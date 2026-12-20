@@ -1,0 +1,30 @@
+{
+  "image": "gnina/gnina:v1.3.3",
+  "image_id": "sha256:9da3dc61eef272cecb60798933a9a977d028c47024845fdf1f05a941ce5e25a2",
+  "receptor": "data/reference/7kk4/receptor_chain_A.pdb",
+  "autobox_ligand": "data/reference/7kk4/olaparib_crystal_A.sdf",
+  "source_candidates": {
+    "B": "experiment/activity/c2_1/B_risk_weighted_candidates.csv",
+    "C": "experiment/activity/c2_1/C_strict_0_5_candidates.csv"
+  },
+  "source_predictions": "experiment/activity/c2/full/predictions.csv",
+  "seed_docking": 42,
+  "seed_3d_base": 20261219,
+  "exhaustiveness": 8,
+  "num_modes": 9,
+  "cnn_scoring": "rescore",
+  "autobox_add": 4,
+  "gpu_device": 0,
+  "workers": 2,
+  "cpu_threads_per_worker": 8,
+  "container_memory": "3g",
+  "timeout_seconds": 240,
+  "max_docking_attempts": 2,
+  "min_disk_free_gb": 10,
+  "commit_stop_fraction": 0.8,
+  "commit_critical_fraction": 0.9,
+  "gpu_free_min_mib": 1200,
+  "pilot_per_group": 4,
+  "first_wave_per_group": 500,
+  "second_wave_per_group": 500
+}

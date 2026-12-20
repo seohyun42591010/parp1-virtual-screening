@@ -1,0 +1,186 @@
+{
+  "source": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\benchmark\\b2\\sample_5000.tsv",
+  "source_rows": 5000,
+  "gpu_name": "NVIDIA GeForce RTX 4060",
+  "settings": {
+    "cpu_1": {
+      "wall_seconds": 12.52557909997995,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 5.98,
+      "peak_system_ram_used_gb": 11.582910464,
+      "peak_process_tree_rss_gb": 0.091348992,
+      "baseline_gpu_used_mb": null,
+      "peak_gpu_used_mb": null,
+      "workers": 1,
+      "rows": 5000,
+      "valid": 4801,
+      "eligible_sample": 1000,
+      "seconds": 12.230986900016433,
+      "rows_per_s": 408.79775613146006,
+      "output_sha256": "bc4dbd6667efabe8f0cb725480c3353570efd2cf7af82818c716eb86b8c3b2fc"
+    },
+    "cpu_4": {
+      "wall_seconds": 2.7408026000193786,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 16.884615384615383,
+      "peak_system_ram_used_gb": 11.703795712,
+      "peak_process_tree_rss_gb": 0.324202496,
+      "baseline_gpu_used_mb": null,
+      "peak_gpu_used_mb": null,
+      "workers": 4,
+      "rows": 5000,
+      "valid": 4801,
+      "eligible_sample": 1000,
+      "seconds": 2.6262870999926236,
+      "rows_per_s": 1903.828412367423,
+      "output_sha256": "bc4dbd6667efabe8f0cb725480c3353570efd2cf7af82818c716eb86b8c3b2fc"
+    },
+    "cpu_8": {
+      "wall_seconds": 2.0955068999901414,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 24.96,
+      "peak_system_ram_used_gb": 11.692457984,
+      "peak_process_tree_rss_gb": 0.61698048,
+      "baseline_gpu_used_mb": null,
+      "peak_gpu_used_mb": null,
+      "workers": 8,
+      "rows": 5000,
+      "valid": 4801,
+      "eligible_sample": 1000,
+      "seconds": 1.8027970000111964,
+      "rows_per_s": 2773.468116470655,
+      "output_sha256": "bc4dbd6667efabe8f0cb725480c3353570efd2cf7af82818c716eb86b8c3b2fc"
+    },
+    "cpu_16": {
+      "wall_seconds": 2.3156529999978375,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 38.63636363636363,
+      "peak_system_ram_used_gb": 12.01281024,
+      "peak_process_tree_rss_gb": 1.188749312,
+      "baseline_gpu_used_mb": null,
+      "peak_gpu_used_mb": null,
+      "workers": 16,
+      "rows": 5000,
+      "valid": 4801,
+      "eligible_sample": 1000,
+      "seconds": 2.01245419998304,
+      "rows_per_s": 2484.528592025666,
+      "output_sha256": "bc4dbd6667efabe8f0cb725480c3353570efd2cf7af82818c716eb86b8c3b2fc"
+    },
+    "gpu_1x128": {
+      "wall_seconds": 15.44095109999762,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 7.425714285714287,
+      "peak_system_ram_used_gb": 12.427431936,
+      "peak_process_tree_rss_gb": 0.893800448,
+      "baseline_gpu_used_mb": 1382,
+      "peak_gpu_used_mb": 1530,
+      "n": 1000,
+      "load_seconds_max": 0.15630000000237487,
+      "predict_seconds_max": 12.59247360000154,
+      "throughput_s": 64.76285000346606,
+      "steady_throughput_s": 79.41251510742717,
+      "cuda_peak_allocated_mb_per_process": [
+        29.83424
+      ],
+      "max_abs_score_difference_vs_1x128": 0.0
+    },
+    "gpu_1x256": {
+      "wall_seconds": 15.66088400001172,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 7.169014084507042,
+      "peak_system_ram_used_gb": 12.420665344,
+      "peak_process_tree_rss_gb": 0.901967872,
+      "baseline_gpu_used_mb": 1375,
+      "peak_gpu_used_mb": 1527,
+      "n": 1000,
+      "load_seconds_max": 0.12609150001662783,
+      "predict_seconds_max": 12.768487199995434,
+      "throughput_s": 63.853355915237714,
+      "steady_throughput_s": 78.31781356215461,
+      "cuda_peak_allocated_mb_per_process": [
+        31.862272
+      ],
+      "max_abs_score_difference_vs_1x128": 4.172325134277344e-07
+    },
+    "gpu_1x512": {
+      "wall_seconds": 15.144121099991025,
+      "exit_codes": [
+        0
+      ],
+      "mean_system_cpu_percent": 7.417391304347826,
+      "peak_system_ram_used_gb": 12.422631424,
+      "peak_process_tree_rss_gb": 0.9112576,
+      "baseline_gpu_used_mb": 1375,
+      "peak_gpu_used_mb": 1527,
+      "n": 1000,
+      "load_seconds_max": 0.13284120001480915,
+      "predict_seconds_max": 12.270543499995256,
+      "throughput_s": 66.03222421409404,
+      "steady_throughput_s": 81.49598263519351,
+      "cuda_peak_allocated_mb_per_process": [
+        35.982336
+      ],
+      "max_abs_score_difference_vs_1x128": 7.152557373046875e-07
+    },
+    "gpu_2x128": {
+      "wall_seconds": 8.813763500016648,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "mean_system_cpu_percent": 12.456410256410253,
+      "peak_system_ram_used_gb": 13.006282752,
+      "peak_process_tree_rss_gb": 1.730945024,
+      "baseline_gpu_used_mb": 1361,
+      "peak_gpu_used_mb": 1667,
+      "n": 1000,
+      "load_seconds_max": 0.18459679998341016,
+      "predict_seconds_max": 5.909113899979275,
+      "throughput_s": 113.45891003294008,
+      "steady_throughput_s": 169.2301107960548,
+      "cuda_peak_allocated_mb_per_process": [
+        29.215232,
+        29.868032
+      ],
+      "max_abs_score_difference_vs_1x128": 1.1920928955078125e-07
+    },
+    "gpu_2x256": {
+      "wall_seconds": 8.858888899994781,
+      "exit_codes": [
+        0,
+        0
+      ],
+      "mean_system_cpu_percent": 12.03846153846154,
+      "peak_system_ram_used_gb": 13.009862656,
+      "peak_process_tree_rss_gb": 1.745068032,
+      "baseline_gpu_used_mb": 1361,
+      "peak_gpu_used_mb": 1667,
+      "n": 1000,
+      "load_seconds_max": 0.17390170000726357,
+      "predict_seconds_max": 5.959906900010537,
+      "throughput_s": 112.88097314332377,
+      "steady_throughput_s": 167.78785588047222,
+      "cuda_peak_allocated_mb_per_process": [
+        31.243264,
+        31.92832
+      ],
+      "max_abs_score_difference_vs_1x128": 4.172325134277344e-07
+    }
+  },
+  "skipped": [],
+  "cpu_outputs_identical": true,
+  "total_seconds": 83.92904809999163
+}

@@ -1,0 +1,31 @@
+{
+  "status": "interrupted_resume_ready",
+  "full_run_status": "interrupted_at_2188000_of_2404139",
+  "source": "chembl_37_id_smiles/chembl_37_id_smiles.txt",
+  "source_sha256": "dac8af44afb68c7fa7e84c055a6ffd485004850866023d31e81c26ef259420a7",
+  "expected_source_rows": 2897819,
+  "pilot_source": "experiment/benchmark/b2/sample_1000.tsv",
+  "model": "models/PARPi-Predict/trained_model/model.pt",
+  "model_sha256": "e76e60707e90a162887326f622cc274752d88a9fe7a7b84d62dd6ba40afd43e2",
+  "preprocess_environment": ".venv/Scripts/python.exe",
+  "inference_environment": ".venv-parpi/Scripts/python.exe",
+  "device": "cuda:0",
+  "preprocess": {
+    "reuse": "scripts/preprocess_library_b1.py convert",
+    "parent": "FragmentParent plus Uncharger; preserve stereochemistry",
+    "lipinski": "MW<=500, HBD<=5, HBA<=10, logP<=5, violations<=1",
+    "full_chunk_rows": 5000,
+    "pilot_chunk_rows": 200,
+    "workers": 8,
+    "global_dedup_key": "parent_smiles",
+    "storage": "Parquet chunks plus SQLite source-to-parent index"
+  },
+  "inference": {"batch_size_per_worker": 128, "gpu_workers": 2, "full_chunk_unique": 1000, "pilot_chunk_unique": 200, "target": "PARP1 classification score", "other_tasks": ["PARP5A", "PARP5B", "PARP2"]},
+  "shortlist": {"global_top": 25000, "additional_scaffold_representatives": 5000, "max_total": 30000, "fill_if_needed": true, "tie_break": ["score_desc", "parent_smiles_asc"]},
+  "resume": "Chunk Parquet SHA256 receipts, SQLite insert-or-ignore, source/model/code/environment config hash, runner and shard locks; same command resumes",
+  "minimum_disk_free_bytes": 5000000000,
+  "execution": "scripts/run_c1.ps1 -Full must be started explicitly by user; Codex did not start it",
+  "baseline_runtime_estimate": {"preprocess_hours": [0.25, 2], "conservative_inference_hours": [7, 30], "eligible_count_estimate": 2406928, "single_worker_b2_point_hours_at_60_4_per_second": 11.1, "two_worker_small_sample_extrapolation_hours_at_113_46_per_second": 5.9, "note": "Measured on 1000 eligible structures; full-library runtime is unverified"},
+  "parallel_benchmark": "experiment/benchmark/c1_parallel/results.json",
+  "interrupted_run_mitigation": {"resume_switch": "-Full -ResumeInference", "gpu_workers": 2, "batch_per_worker": 128, "new_chunks_per_worker_per_process": 25, "internal_threads": {"OPENBLAS_NUM_THREADS": 1, "OMP_NUM_THREADS": 1, "MKL_NUM_THREADS": 1, "NUMEXPR_NUM_THREADS": 1, "BLIS_NUM_THREADS": 1}, "pipeline_hash_unchanged": true}
+}

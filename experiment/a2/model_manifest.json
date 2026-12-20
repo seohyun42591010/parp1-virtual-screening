@@ -1,0 +1,225 @@
+{
+  "recorded_utc": "2026-12-18T20:16:30.093524+00:00",
+  "phase": "A-2",
+  "models": {
+    "parpi_predict": {
+      "name": "PARPi-Predict FP-GNN multi-task classifier",
+      "source_url": "https://github.com/idrugLab/PARPi-Predict",
+      "commit": "1eee8d880b0c8ed5d7f81199644aaa0c8e28a5a1",
+      "license": "No repository LICENSE file found; external source/checkpoint not redistributed through Git.",
+      "checkpoint": {
+        "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\models\\PARPi-Predict\\trained_model\\model.pt",
+        "size_bytes": 5119377,
+        "sha256": "e76e60707e90a162887326f622cc274752d88a9fe7a7b84d62dd6ba40afd43e2"
+      },
+      "interpreter": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\.venv-parpi\\Scripts\\python.exe",
+      "packages": {
+        "python": "3.11.9",
+        "torch": "2.3.1+cu121",
+        "torch_cuda": "12.1",
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "rdkit": "2026.03.6",
+        "scikit-learn": "1.9.1"
+      },
+      "model_tasks_checkpoint_order": [
+        "O95271",
+        "P09874",
+        "Q9H2K2",
+        "Q9UGN5"
+      ],
+      "task_id_to_biology": {
+        "O95271": "PARP5A / tankyrase-1",
+        "P09874": "PARP1",
+        "Q9H2K2": "PARP5B / tankyrase-2",
+        "Q9UGN5": "PARP2"
+      },
+      "output_semantics": "Four 0..1 classification scores; PARP1 is P09874 and reported as parp1_activity_score. Not pIC50, IC50, calibrated probability, or measured selectivity.",
+      "device": "cuda:0",
+      "batch_size": 50,
+      "eval_mode_during_inference": true,
+      "checkpoint_keys": 28,
+      "missing_keys": [],
+      "unexpected_keys": [],
+      "shape_mismatches": [],
+      "smoke_input_rows": 13,
+      "valid_rows_scored": 11,
+      "invalid_and_missing_rows_not_scored": 2,
+      "duplicate_rows_mapped": 1,
+      "repeated_run_max_abs_difference": {
+        "O95271": 0.0,
+        "P09874": 0.0,
+        "Q9H2K2": 0.0,
+        "Q9UGN5": 0.0
+      },
+      "run_command": "python scripts\\run_parpi_a2.py",
+      "execution_status": "success",
+      "reference_status": "partial",
+      "olaparib_scores": {
+        "parp1_activity_score": 0.999789535999298,
+        "parp2_activity_score": 0.9904391765594482,
+        "parp5a_activity_score": 0.42869633436203,
+        "parp5b_activity_score": 0.4987381994724273
+      },
+      "published_reference_comparison": {
+        "parp1_activity_score": {
+          "actual": 0.999789535999298,
+          "published_reference": 1.0,
+          "absolute_difference": 0.00021046400070201532,
+          "within_0_01": true
+        },
+        "parp2_activity_score": {
+          "actual": 0.9904391765594482,
+          "published_reference": 0.999,
+          "absolute_difference": 0.008560823440551757,
+          "within_0_01": true
+        },
+        "parp5a_activity_score": {
+          "actual": 0.42869633436203,
+          "published_reference": 0.496,
+          "absolute_difference": 0.06730366563797002,
+          "within_0_01": false
+        },
+        "parp5b_activity_score": {
+          "actual": 0.4987381994724273,
+          "published_reference": 0.415,
+          "absolute_difference": 0.08373819947242733,
+          "within_0_01": false
+        }
+      },
+      "source_code_patch": "None. Wrapper filters invalid/missing rows before calling upstream predict.py; upstream invalid-row bug is avoided without editing third-party files.",
+      "output_hashes": {
+        "parpi_predictions_raw.csv": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\a2\\parpi_predictions_raw.csv",
+          "size_bytes": 2048,
+          "sha256": "d1a94cf1869a10ff54bc61c8af4908770bd7e2aa09a59cd3ed057edd3bce83cc"
+        },
+        "parpi_predictions_repeat_raw.csv": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\a2\\parpi_predictions_repeat_raw.csv",
+          "size_bytes": 2048,
+          "sha256": "d1a94cf1869a10ff54bc61c8af4908770bd7e2aa09a59cd3ed057edd3bce83cc"
+        },
+        "parpi_predictions.csv": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\a2\\parpi_predictions.csv",
+          "size_bytes": 4016,
+          "sha256": "b4c8e2e98a922e43bb7b922fbd2438a4b6133e58e275b1694bd7a60889b88965"
+        }
+      }
+    },
+    "admet_ai": {
+      "name": "ADMET-AI",
+      "source_url": "https://github.com/swansonk14/admet_ai",
+      "version": "2.0.1",
+      "license": "MIT (package source); existing packaged checkpoints used in place, not redistributed.",
+      "interpreter": "C:\\Users\\DS\\deep-learning\\.python311\\python.exe",
+      "packages": {
+        "python": "3.11.9",
+        "admet-ai": "2.0.1",
+        "torch": "2.3.0+cpu",
+        "torch_cuda": null,
+        "numpy": "1.26.4",
+        "pandas": "2.2.3",
+        "rdkit": "2026.03.6",
+        "chemprop": "2.3.1",
+        "lightning": "2.6.6"
+      },
+      "device": "cpu",
+      "model_path": "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models",
+      "checkpoint_files": {
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_classification\\model_0.pt": {
+          "size_bytes": 1320249,
+          "sha256": "9a5fb298a6564e8ef739890c90b02e831521073f49eefd2310fb56cdb61a2378"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_classification\\model_1.pt": {
+          "size_bytes": 1320249,
+          "sha256": "2bf047553eef397060af376e78dd4e990114df8428e05f734c4e4aca284280ca"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_classification\\model_2.pt": {
+          "size_bytes": 1320249,
+          "sha256": "0e9d7eb3ff0b53bd2f20e43a75e0872c682b0ee27059dd50735c416d97a3fd24"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_classification\\model_3.pt": {
+          "size_bytes": 1320249,
+          "sha256": "4b35cb5686f23c6e3e5a4c587a5c4dd79b7f1f46be26684260c0b78366145d58"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_classification\\model_4.pt": {
+          "size_bytes": 1320249,
+          "sha256": "9fdac559e3058b5f7b03780f9c696223d27adb94c78f9eb9aba6154e2dbff492"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_regression\\model_0.pt": {
+          "size_bytes": 1300041,
+          "sha256": "c709dc4526dc7f6cf39cea64190f63adbb2b95e280d34582c492fc53da64a1a4"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_regression\\model_1.pt": {
+          "size_bytes": 1300041,
+          "sha256": "57e8011a180cddf8acf66f94f5b123023c3fed503e3870a2f3f6f5300a7f3c82"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_regression\\model_2.pt": {
+          "size_bytes": 1300041,
+          "sha256": "05e8509fea4ddc4686c521d75ee2fe770113cb93f09a849a6378b0a0e3ce113e"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_regression\\model_3.pt": {
+          "size_bytes": 1300041,
+          "sha256": "04b265ff444190247b159932ab2225afc844bae9552299bf1ddf99b336c28d71"
+        },
+        "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\models\\admet_regression\\model_4.pt": {
+          "size_bytes": 1300041,
+          "sha256": "b58c76493744edfb022e50e531a8ad82453bdf543c2195d878ecfd248795c7c8"
+        }
+      },
+      "drugbank_reference_path": "C:\\Users\\DS\\deep-learning\\.python311\\Lib\\site-packages\\admet_ai\\resources\\data\\drugbank_approved.csv",
+      "api": "ADMETModel(num_workers=0).predict(list[str])",
+      "output_semantics": "52 model/physicochemical properties plus 52 DrugBank approved-set percentiles (104 output columns). Classification scores and regression values follow endpoint metadata; percentile fields are comparisons against the bundled reference set.",
+      "endpoint_metadata_path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\admet\\a2\\endpoint_metadata.json",
+      "input_rows": 13,
+      "unique_valid_smiles": 10,
+      "scored_rows_after_duplicate_mapping": 11,
+      "not_scored_rows": 2,
+      "all_numeric_outputs_finite": true,
+      "load_seconds": 0.10948530002497137,
+      "predict_seconds": 0.3506143999984488,
+      "run_command": "C:\\Users\\DS\\deep-learning\\.python311\\python.exe scripts\\run_admet_a2.py",
+      "execution_status": "success",
+      "compatibility_note": "Installed package metadata requires torch>=2.8.0 but this pre-existing interpreter has torch 2.3.0+cpu. Import, bundled checkpoint loading, and actual local inference completed successfully on CPU; maintain this caveat and prefer a dedicated supported environment before larger jobs.",
+      "output_hashes": {
+        "admet_predictions_raw.csv": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\admet\\a2\\admet_predictions_raw.csv",
+          "size_bytes": 18093,
+          "sha256": "faf6b658d4bfd2b719cfe098e5ec5d527c52fec8c79858cb7cbb2c4b2d43fb9c"
+        },
+        "admet_predictions.csv": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\admet\\a2\\admet_predictions.csv",
+          "size_bytes": 25007,
+          "sha256": "58a51a25ee4ce7d021f5093309365997de32cd36fb281c263ee33e912079815f"
+        },
+        "endpoint_metadata.json": {
+          "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\admet\\a2\\endpoint_metadata.json",
+          "size_bytes": 33029,
+          "sha256": "543b63da49769da27398279188216a9e5a7a268cfa3bd72dd0249babe2873c7c"
+        }
+      }
+    },
+    "molecular_generation_gnn": {
+      "name": "Molecular-Generation GNN predictor",
+      "source_url": "https://github.com/AppliedAI-Lab/Molecular-Generation",
+      "commit": "\ufffd\ufffdc\u0000d\u00004\u0000a\u0000d\u00003\u00009\u0000a\u0000b\u00004\u00001\u00001\u00009\u00007\u0000c\u0000e\u00004\u00008\u0000d\u00001\u00008\u00006\u00006\u00008\u0000c\u00007\u00005\u0000f\u0000e\u0000c\u00001\u00002\u0000a\u00005\u00007\u00001\u00000\u00006\u00005\u00009\u0000",
+      "status": "deferred",
+      "checkpoint_downloaded": false,
+      "reason": "The Drive page did not expose a file listing or sizes; predictor-only checkpoint could not be identified, so no archive was downloaded.",
+      "no_model_execution": true
+    }
+  },
+  "shared_fixture": {
+    "path": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\a2\\smoke_inputs.csv",
+    "size_bytes": 2974,
+    "sha256": "35c9c15b8e55b61a60fedf4b79aa7a105146541efe66db75a4799a12ad9ab22c"
+  },
+  "reference_sources": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\activity\\a2\\reference_sources.json",
+  "environment_manifest": "C:\\Users\\DS\\deep-learning\\parp1-virtual-screening\\experiment\\environment\\a2\\model_environment_manifest.json",
+  "limitations": [
+    "PARPi Olaparib PARP5A and PARP5B outputs differ from the published reference by more than 0.01; no values were adjusted.",
+    "ADMET-AI inference succeeded, but its installed torch dependency is below the package metadata minimum.",
+    "Regression GNN was deferred because checkpoint file identities/sizes could not be verified from the shared folder listing.",
+    "Small smoke set is not independent generalization or selectivity validation."
+  ]
+}

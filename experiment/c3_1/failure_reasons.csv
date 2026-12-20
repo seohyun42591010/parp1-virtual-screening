@@ -1,0 +1,6 @@
+stage,reason,count,fraction_of_841,fraction_of_2000
+3d,ETKDG_embed_failed,73,0.08680142687277051,0.0365
+3d,SDF_structure_mismatch,60,0.0713436385255648,0.03
+3d,unassigned_double_bond_stereo,69,0.08204518430439953,0.0345
+3d,unassigned_tetrahedral_stereo,636,0.7562425683709869,0.318
+docking,output_validation_invalid_pose_sdf,3,0.0035671819262782403,0.0015

@@ -1,0 +1,80 @@
+{
+  "method": "heavy atoms within 4.0 Å, unaligned native receptor/ligand coordinates; severe clash <1.5 Å; xy visualization is projection, not H-bond analysis",
+  "rows": [
+    {
+      "candidate_id": "C3B0014",
+      "top1_sdf_sha256": "772402fe5137fc4db78b86f4f0844a153e0d94127f8f40d63b0dc81383501343",
+      "heavy_atom_contacts_4A": 74,
+      "contact_residue_count": 10,
+      "contact_residues_min_distance_A": {
+        "A:GLY863": 2.6717034884133395,
+        "A:SER864": 3.0735932212965316,
+        "A:GLU988": 3.144660274179072,
+        "A:HIS862": 3.2973904985609446,
+        "A:TYR907": 3.38540218733314,
+        "A:SER904": 3.5211260840816245,
+        "A:TYR896": 3.614607483531236,
+        "A:LYS903": 3.757504842312248,
+        "A:ASP766": 3.8412815856169673,
+        "A:ASP770": 3.994275655234626
+      },
+      "min_receptor_heavy_distance_A": 2.6717034884133395,
+      "severe_clash_pairs_below_1_5A": 0,
+      "ligand_centroid_distance_to_crystal_olaparib_A": 2.663609722767463
+    },
+    {
+      "candidate_id": "C3C0251",
+      "top1_sdf_sha256": "a9c76abda7aaf6713fa41aaf3df3e54ee535cc039bd65a3d30e4c414bcc9dcf4",
+      "heavy_atom_contacts_4A": 93,
+      "contact_residue_count": 17,
+      "contact_residues_min_distance_A": {
+        "A:ARG878": 2.6703518288794834,
+        "A:ASP770": 2.80317627344411,
+        "A:TYR907": 2.979145880953131,
+        "A:TYR896": 3.148137838468957,
+        "A:ILE872": 3.181958833800338,
+        "A:ASP766": 3.3014832393940763,
+        "A:SER904": 3.329994451947329,
+        "A:PHE897": 3.4172929417888653,
+        "A:HIS862": 3.4407354213888643,
+        "A:LYS903": 3.5282338287024,
+        "A:LEU877": 3.5795427766685517,
+        "A:ALA898": 3.633068682257464,
+        "A:TRP861": 3.662052682581177,
+        "A:ILE895": 3.6840933945816334,
+        "A:TYR889": 3.8074193412336395,
+        "A:GLY876": 3.9493088369992018,
+        "A:GLU988": 3.9701289903477948
+      },
+      "min_receptor_heavy_distance_A": 2.6703518288794834,
+      "severe_clash_pairs_below_1_5A": 0,
+      "ligand_centroid_distance_to_crystal_olaparib_A": 0.827280656130061
+    },
+    {
+      "candidate_id": "C3C0277",
+      "top1_sdf_sha256": "71fae5a1fab9470c03a314aab82cad079931d4d2011bc7e8a567e9fcac347594",
+      "heavy_atom_contacts_4A": 70,
+      "contact_residue_count": 15,
+      "contact_residues_min_distance_A": {
+        "A:ASN767": 2.664271414477135,
+        "A:ASN868": 2.6983593478260097,
+        "A:SER904": 2.82802641253578,
+        "A:TYR907": 2.851610655401612,
+        "A:TYR689": 3.0684941763021145,
+        "A:SER864": 3.116865390099481,
+        "A:ASP766": 3.1241029976618893,
+        "A:ARG865": 3.1685515476318176,
+        "A:GLU988": 3.2521081747076006,
+        "A:HIS909": 3.276857047538082,
+        "A:TYR896": 3.4764302740023427,
+        "A:PHE897": 3.5401259553863342,
+        "A:ALA898": 3.581629599777175,
+        "A:LYS903": 3.6112833702161895,
+        "A:GLY863": 3.612627744454168
+      },
+      "min_receptor_heavy_distance_A": 2.664271414477135,
+      "severe_clash_pairs_below_1_5A": 0,
+      "ligand_centroid_distance_to_crystal_olaparib_A": 2.931874067213756
+    }
+  ]
+}

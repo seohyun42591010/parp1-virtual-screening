@@ -1,0 +1,59 @@
+{
+  "status": "partial",
+  "dry_run": "experiment/e2/dry_run.json",
+  "checks": [
+    {
+      "name": "skill_entry_and_references",
+      "status": "pass",
+      "evidence": ["skill/SKILL.md", "skill/references/evidence_map.md", "skill/references/figures_and_tables.md", "skill/references/reproducibility.md"]
+    },
+    {
+      "name": "essential_relative_paths",
+      "status": "pass",
+      "observed": "20 required files present; report paths use repository root",
+      "evidence": ["experiment/e2/dry_run.json"]
+    },
+    {
+      "name": "core_metrics_and_candidates",
+      "status": "pass",
+      "observed": "20 funnel values and C-1/B-1.1/A-3/C-3/D-1 source cross-checks; D-1 6 and D-2 5 identities; D-2 five score directions; D20024 affinity +0.82885 kcal/mol; final five absent from both original isomeric and connectivity match sets",
+      "evidence": ["experiment/e2/dry_run.json", "experiment/e1/key_results.csv", "experiment/e1/candidate_summary.csv", "experiment/d2_1/candidate_comparison.csv"]
+    },
+    {
+      "name": "selected_figure_table_inputs",
+      "status": "pass",
+      "observed": "six valid PNG headers at >=900x450 pixels and four table sources present; final document-size readability remains untested",
+      "evidence": ["experiment/e2/dry_run.json", "experiment/e1/figure_table_manifest.json"]
+    },
+    {
+      "name": "admet_e1_provenance_discrepancy",
+      "status": "partial",
+      "observed": "E-1 model_inventory.csv cites experiment/a2_1/model_manifest.json for ADMET output semantics; actual field is experiment/a2/model_manifest.json models.admet_ai.output_semantics. Skill maps to actual field; E-1 original preserved.",
+      "evidence": ["experiment/e1/model_inventory.csv", "experiment/a2/model_manifest.json", "skill/references/evidence_map.md"]
+    },
+    {
+      "name": "github_submission_state",
+      "status": "partial",
+      "observed": "git ls-files returned zero; all content untracked. D-2 full, C-1 full and model weights are ignored. No add, commit or push executed.",
+      "evidence": [".gitignore", "experiment/e2/submission_readiness.md"]
+    },
+    {
+      "name": "docx_environment",
+      "status": "partial",
+      "observed": "python-docx 1.2.0 and local Microsoft Word executable found; actual creation/Word rendering not run; LibreOffice/soffice/pandoc absent from PATH",
+      "evidence": ["experiment/e2/phase_e2_summary.md"]
+    },
+    {
+      "name": "solar_pro4_report_and_render",
+      "status": "not_tested",
+      "observed": "Deferred by E-2 scope; no DOCX/PDF or page-count claim",
+      "evidence": ["experiment/e2/solar_run_instructions.md"]
+    },
+    {
+      "name": "bibliography_cover_and_research_limits",
+      "status": "partial",
+      "observed": "Some primary bibliography metadata and school cover requirements need verification. Patent novelty, pretraining independence, efficacy and safety are not established.",
+      "evidence": ["experiment/e1/references_and_licenses.md", "experiment/e1/validation.json"]
+    }
+  ]
+}
