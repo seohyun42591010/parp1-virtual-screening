@@ -21,3 +21,6 @@
 /scripts/d2_pipeline.py -text
 /scripts/finalize_d1.py -text
 /scripts/prepare_a3.py -text
+
+# Preserve submitted input bytes across Windows clones.
+* -text
