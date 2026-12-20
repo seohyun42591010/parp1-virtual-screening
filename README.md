@@ -1,5 +1,11 @@
 # PARP1 가상 선별 연구 — 보고서 독립 재생성 안내
 
+## GitHub URL로 보고서 생성을 요청받은 AI 에이전트
+
+1. 프로젝트 외부에서 시작하면 먼저 저장소 전체를 새 폴더에 clone하거나 ZIP으로 내려받아 압축을 푼다. `opencode.json`, `skill/`, `experiment/`가 있는 루트로 이동한다.
+2. [AGENTS.md](AGENTS.md), [Skill](skill/SKILL.md), [Solar 실행 지침](experiment/e3_3/solar_rebuild_instructions.md)을 직접 읽는다. 아래 3–5절에 따라 환경을 확인하고 기존 제출 보고서를 제외한 별도 작업본을 만든다. `report/`가 비어 있는지 확인하고 모든 명령은 작업본 루트에서 실행한다.
+3. 지정된 입력 검증, 계획·원고 작성, DOCX 조판, 출력 검증과 수동 검토를 순서대로 수행한다. 필수 자료나 실행 환경이 부족하면 대체 문서를 만들지 말고 제한 사항을 보고한다.
+
 ## 1. 목적과 범위
 
 이 저장소는 E-3.8 보고서 작성에 사용한 E-3.7 버전의 Skill, 실험 결과, 설정, 그림·표 및 보고서 생성·검증 코드를 제공한다. 저장된 계산 근거를 사용하여 OpenCode의 Solar Pro4로 한국어 학술 연구 보고서를 독립적으로 재생성하는 것이 목적이다.
@@ -75,6 +81,8 @@ if ($LASTEXITCODE -ne 0) { throw '입력 검증 실패: 검사 결과를 확인�
 기존 경량 입력 검증은 PASS 12개, PARTIAL 3개, FAIL 0개였다. PARTIAL은 일부 원본 활동·좌표 자료 미포함, 전체 D-2 기록 미포함 및 ADMET 근거 경로 차이에 따른 제한이다. DOCX 조판 확인은 입력 검증 시 별도 `not_tested` 상태일 수 있다. 새 환경에서는 실제 출력 상태를 확인하고, FAIL이 발생하면 원인을 해결하기 전 집필하지 않는다.
 
 ## 6. OpenCode에서 Solar Pro4 독립 집필
+
+`opencode.json` enables automatic Skill discovery; in OpenCode, enter `/skill` and select `parp1-virtual-screening-report`.
 
 `skill/SKILL.md`와 전체 `skill/` 폴더는 저장소 내 원래 위치에 유지한다. 이 Skill은 저장소 루트 기준으로 실험 근거를 읽으므로 SKILL.md만 다른 위치에 복사하여 실행하지 않는다. 아래 프롬프트에서 경로를 직접 지정해 읽는 방식으로도 실행할 수 있으며, 별도 Skill 등록을 사용하는 경우에도 원본 프로젝트 경로 및 참조 관계를 유지한다.
 
